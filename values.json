@@ -1,0 +1,348 @@
+{
+ "updated": "2026-12-05T16:38:56Z",
+ "source": "bloxfruitsvalues.com",
+ "items": {
+  "West Dragon": {
+   "v": 2880000000,
+   "d": 8,
+   "t": null,
+   "k": "f"
+  },
+  "valuation": {
+   "v": 5640000000,
+   "d": 9,
+   "t": null,
+   "k": "f"
+  },
+  "East Dragon": {
+   "v": 2400000000,
+   "d": 8,
+   "t": null,
+   "k": "f"
+  },
+  "Kitsune": {
+   "v": 480000000,
+   "d": 10,
+   "t": null,
+   "k": "f"
+  },
+  "Control": {
+   "v": 90000000,
+   "d": 7,
+   "t": null,
+   "k": "f"
+  },
+  "Magnet": {
+   "v": 330000000,
+   "d": 8,
+   "t": null,
+   "k": "f"
+  },
+  "Yeti": {
+   "v": 70000000,
+   "d": 6,
+   "t": null,
+   "k": "f"
+  },
+  "Gas": {
+   "v": 60000000,
+   "d": 10,
+   "t": null,
+   "k": "f"
+  },
+  "Tiger": {
+   "v": 80000000,
+   "d": 7,
+   "t": null,
+   "k": "f"
+  },
+  "Lightning": {
+   "v": 20000000,
+   "d": 6,
+   "t": null,
+   "k": "f"
+  },
+  "Venom": {
+   "v": 100000000,
+   "d": 7,
+   "t": null,
+   "k": "f"
+  },
+  "Dough": {
+   "v": 30000000,
+   "d": 10,
+   "t": null,
+   "k": "f"
+  },
+  "Pain": {
+   "v": 10000000,
+   "d": 5,
+   "t": null,
+   "k": "f"
+  },
+  "T-Rex": {
+   "v": 20000000,
+   "d": 8,
+   "t": null,
+   "k": "f"
+  },
+  "Gravity": {
+   "v": 10000000,
+   "d": 5,
+   "t": null,
+   "k": "f"
+  },
+  "Mammoth": {
+   "v": 10000000,
+   "d": 5,
+   "t": null,
+   "k": "f"
+  },
+  "Spirit": {
+   "v": 10000000,
+   "d": 7,
+   "t": null,
+   "k": "f"
+  },
+  "Shadow": {
+   "v": 6500000,
+   "d": 5,
+   "t": null,
+   "k": "f"
+  },
+  "Portal": {
+   "v": 10000000,
+   "d": 10,
+   "t": null,
+   "k": "f"
+  },
+  "Buddha": {
+   "v": 10000000,
+   "d": 10,
+   "t": null,
+   "k": "f"
+  },
+  "Blizzard": {
+   "v": 5000000,
+   "d": 5,
+   "t": null,
+   "k": "f"
+  },
+  "Creation": {
+   "v": 2000000,
+   "d": 2,
+   "t": null,
+   "k": "f"
+  },
+  "Phoenix": {
+   "v": 2750000,
+   "d": 3,
+   "t": null,
+   "k": "f"
+  },
+  "Sound": {
+   "v": 2500000,
+   "d": 4,
+   "t": null,
+   "k": "f"
+  },
+  "Spider": {
+   "v": 1500000,
+   "d": 2,
+   "t": null,
+   "k": "f"
+  },
+  "Hellfire Gas": {
+   "v": 80000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Doghouse (Frame Break)": {
+   "v": 11550000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Rabid Dog Blade": {
+   "v": 20640000000,
+   "d": 7,
+   "t": null,
+   "k": "l"
+  },
+  "Dog Blade": {
+   "v": 1380000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Fiend Yeti": {
+   "v": 1200000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Galaxy Empyrean Kitsune": {
+   "v": 11430000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Ember West Dragon": {
+   "v": 8550000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Crimson Empyrean Kitsune": {
+   "v": 9330000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Vibes (Frame Break)": {
+   "v": 11430000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Arcsteel Magnet": {
+   "v": 2800000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Runic Fiend": {
+   "v": 2520000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Starlight Gravity": {
+   "v": 310000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Scarlet Ghost": {
+   "v": 20000000,
+   "d": 2,
+   "t": null,
+   "k": "l"
+  },
+  "Lime Blade": {
+   "v": 10000000,
+   "d": 1,
+   "t": null,
+   "k": "l"
+  },
+  "Meme-Meme": {
+   "v": 6060000000,
+   "d": null,
+   "t": null,
+   "k": "l"
+  },
+  "Divine Portal": {
+   "v": 2340000000,
+   "d": 9,
+   "t": null,
+   "k": "l"
+  },
+  "Parrot": {
+   "v": 8730000000,
+   "d": 4,
+   "t": null,
+   "k": "l"
+  },
+  "Purple Lightning": {
+   "v": 5940000000,
+   "d": 7,
+   "t": null,
+   "k": "l"
+  },
+  "Red Lightning": {
+   "v": 2310000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Yellow Lightning": {
+   "v": 130000000,
+   "d": 9,
+   "t": null,
+   "k": "l"
+  },
+  "Green Lightning": {
+   "v": 190000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Werewolf": {
+   "v": 840000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Rose Quartz Diamond": {
+   "v": 180000000,
+   "d": 5,
+   "t": null,
+   "k": "l"
+  },
+  "Fruit Notifier": {
+   "v": 2640000000,
+   "d": 9,
+   "t": null,
+   "k": "g"
+  },
+  "Dark Blade": {
+   "v": 780000000,
+   "d": 9,
+   "t": null,
+   "k": "g"
+  },
+  "Mythical Scrolls": {
+   "v": 1110000000,
+   "d": 4,
+   "t": null,
+   "k": "g"
+  },
+  "Legendary Scrolls": {
+   "v": 510000000,
+   "d": 3,
+   "t": null,
+   "k": "g"
+  },
+  "+1 Fruit Storage": {
+   "v": 270000000,
+   "d": 10,
+   "t": null,
+   "k": "g"
+  },
+  "2x Mastery": {
+   "v": 300000000,
+   "d": 10,
+   "t": null,
+   "k": "g"
+  },
+  "2x Money": {
+   "v": 300000000,
+   "d": 10,
+   "t": null,
+   "k": "g"
+  },
+  "2x Boss Drops": {
+   "v": 180000000,
+   "d": 8,
+   "t": null,
+   "k": "g"
+  },
+  "Fast Boats": {
+   "v": 180000000,
+   "d": 9,
+   "t": null,
+   "k": "g"
+  }
+ }
+}
