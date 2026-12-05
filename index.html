@@ -93,9 +93,9 @@ aside header small{display:block;color:var(--mut);font-weight:400}
   <div id="bres"></div></div><div class="bright"><h2 class="kt">Kits PvP</h2><p class="bsub">Clique sur un kit pour voir ses combos.</p><div id="kits"></div><p class="bsub">Combos tirés d'un guide de PvP. À tester en serveur privé : les touches et les timings peuvent changer avec les mises à jour. Quand le guide ne cite pas de gun, j'ai mis la Skull Guitar (ancienne Soul Guitar) en départ de combo : le wiki la décrit comme un très bon starter de combo en PvP.</p></div></div></section>
 <section id="farm"><h1>FARM</h1><p class="bsub">Toutes les quêtes de niveau, île par île, de la première à la dernière, par mer.</p>
 <div class="fgrid"><div id="fl"></div><div class="fr"><div class="fp"><h2 class="ft">Où farmer ?</h2><label for="fs">Ton niveau (1 à 3000)</label><div class="lvrow"><input id="fs" type="range" min="1" max="3000" step="1" value="15"><input id="fn" type="number" inputmode="numeric" min="1" max="3000" value="15"></div><div id="fres"></div></div></div></div></section>
-<section id="value"><h1>VALUE</h1><p class="bsub">Valeur et demande (sur 10) de chaque fruit et objet limité (skins, bannières, épées), et calculateur de trade.</p>
-<div class="vgrid"><div class="vl"><div class="vtools"><input id="vq" placeholder="Rechercher un fruit..." autocomplete="off"><select id="vf"><option value="a">Tout</option><option value="f">Fruits</option><option value="l">Limited</option></select><select id="vs"><option value="v">Trier : value</option><option value="d">Trier : demande</option><option value="n">Trier : nom</option></select></div><div id="vlist"></div>
-<p class="bsub">Valeurs de bloxfruitsvalues.com (27 novembre 2026) pour 24 fruits et 23 objets limités. Les éléments marqués * (19 fruits de Love à Spring, et 8 objets limités) ne s'affichent pas sur ce site chez moi : leurs valeurs viennent d'autres sites de valeurs. Valeur de l'objet normal, pas permanent. « ? » : demande inconnue. Les valeurs changent souvent.</p></div>
+<section id="value"><h1>VALUE</h1><p class="bsub">Valeur et demande (sur 10) de chaque fruit, objet limité (skins, bannières, épées) et gamepass, et calculateur de trade.</p>
+<div class="vgrid"><div class="vl"><div class="vtools"><input id="vq" placeholder="Rechercher un fruit..." autocomplete="off"><select id="vf"><option value="a">Tout</option><option value="f">Fruits</option><option value="l">Limited</option><option value="g">Gamepass</option></select><select id="vs"><option value="v">Trier : value</option><option value="d">Trier : demande</option><option value="n">Trier : nom</option></select></div><div id="vlist"></div>
+<p class="bsub">Valeurs de bloxfruitsvalues.com (27 novembre 2026) pour 24 fruits et 23 objets limités. Les éléments marqués * (19 fruits de Love à Spring, 8 objets limités et les 9 gamepasses) ne s'affichent pas sur ce site chez moi : leurs valeurs viennent d'autres sites de valeurs (gamepasses : septembre 2026). Valeur de l'objet normal, pas permanent. « ? » : demande inconnue. Les valeurs changent souvent.</p><p class="bsub" id="vup"></p></div>
 <div class="vr2"><div class="fp vp"><h2 class="ft">Trade</h2>
 <label>Ce que tu mets (jusqu'à 4)</label><div class="tadd"><select id="va" data-nt></select><input id="qa" type="number" min="1" max="4" value="1"><button id="ba">Ajouter</button></div><div id="la"></div>
 <label>Ce qu'il met (jusqu'à 4)</label><div class="tadd"><select id="vb" data-nt></select><input id="qb" type="number" min="1" max="4" value="1"><button id="bb">Ajouter</button></div><div id="lb"></div>
@@ -167,7 +167,7 @@ let cat="Tous";
 function render(){
   const q=norm($("q").value);
   const r=DATA.filter(e=>(cat==="Tous"||e.c===cat)&&(!q||norm(e.n+e.c+e.d).includes(q)||e.a.some(k=>norm(k).includes(q))));
-  $("grid").innerHTML=r.length?r.map(e=>`<div class="card" data-n="${e.n}"><div class="img">${e.i?`<img src="${e.i}" alt="">`:"Image"}</div><h3>${e.n}</h3><span class="tag">${e.c}</span><p>${e.d}</p></div>`).join(""):'<div class="empty">Aucun résultat.</div>';
+  $("grid").innerHTML=r.length?r.map(e=>`<div class="card" data-n="${e.n}"><div class="img">${e.i?`<img src="${e.i}" alt="" onerror="this.remove()">`:"Image"}</div><h3>${e.n}</h3><span class="tag">${e.c}</span><p>${e.d}</p></div>`).join(""):'<div class="empty">Aucun résultat.</div>';
 }
 CATS.forEach(c=>{const b=document.createElement("button");b.className="tab"+(c===cat?" on":"");b.textContent=c;b.onclick=()=>{cat=c;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.textContent===c));render()};$("tabs").appendChild(b)});
 $("q").oninput=render;
@@ -212,7 +212,7 @@ const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 function related(i){const e=DATA[i];const tx=s=>[s.d,s.h,s.u].concat((s.x||[]).map(z=>z[1])).join(" ");const me=tx(e);const rx=n=>new RegExp("(^|[^a-z0-9])"+n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z0-9])","i");const ok=n=>n.length>4&&n!=="Combat";
   return DATA.map((o,j)=>j).filter(j=>j!==i&&((ok(DATA[j].n)&&rx(DATA[j].n).test(me))||(ok(e.n)&&rx(e.n).test(tx(DATA[j])))))}
 function show(i){const e=DATA[i];const S=(t,p)=>'<div class="sec"><h4>'+t+'</h4><p>'+esc(p)+'</p></div>';const rel=related(i);
-  $("page").innerHTML='<button class="back" onclick="location.hash=\'\'">← Retour</button><div class="pg"><h2>'+esc(e.n)+'</h2><span class="tag">'+e.c+'</span><div class="img" style="margin-top:10px">'+(e.i?'<img src="'+e.i+'" alt="">':'Image')+'</div>'+S("Description",e.d)+S("Comment l'obtenir",e.h)+S("À quoi ça sert",e.u)+(e.x||[]).map(z=>S(z[0],z[1])).join("")+(rel.length?'<div class="sec"><h4>Voir aussi</h4><div class="rel">'+rel.map(j=>'<button onclick="location.hash=\'f'+j+'\'">'+esc(DATA[j].n)+'</button>').join("")+'</div></div>':'')+'</div>';
+  $("page").innerHTML='<button class="back" onclick="location.hash=\'\'">← Retour</button><div class="pg"><h2>'+esc(e.n)+'</h2><span class="tag">'+e.c+'</span><div class="img" style="margin-top:10px">'+(e.i?'<img src="'+e.i+'" alt="" onerror="this.remove()">':'Image')+'</div>'+S("Description",e.d)+S("Comment l'obtenir",e.h)+S("À quoi ça sert",e.u)+(e.x||[]).map(z=>S(z[0],z[1])).join("")+(rel.length?'<div class="sec"><h4>Voir aussi</h4><div class="rel">'+rel.map(j=>'<button onclick="location.hash=\'f'+j+'\'">'+esc(DATA[j].n)+'</button>').join("")+'</div></div>':'')+'</div>';
   document.querySelector("main").classList.add("det");window.scrollTo(0,0)}
 function route(){const bv=location.hash==="#bounty",fv=location.hash==="#farm",vv=location.hash==="#value",iv=location.hash==="#ia";document.body.classList.toggle("bv",bv);document.body.classList.toggle("fv",fv);document.body.classList.toggle("vv",vv);document.body.classList.toggle("iv",iv);if(bv||fv||vv||iv){window.scrollTo(0,0);setTimeout(()=>window.scrollTo(0,0),60)}document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("on",x.dataset.v===(bv?"bounty":fv?"farm":vv?"value":iv?"ia":"wiki")));const m=/^#f(\d+)$/.exec(location.hash);if(m&&DATA[+m[1]])show(+m[1]);else document.querySelector("main").classList.remove("det")}
 window.onhashchange=route;
@@ -442,15 +442,24 @@ Emerald Diamond|Limited|180M|?|-|2
 Torment Pain|Limited|80M|?|-|2
 Ruby Diamond|Limited|80M|?|-|2
 Eagle Glacier|Limited|25M|?|-|2
-Celebration Bomb|Limited|10M|?|-|2`;
+Celebration Bomb|Limited|10M|?|-|2
+Fruit Notifier|Gamepass|4.18B|6|Stable|2
+Mythical Scroll|Gamepass|1.6B|5|High|2
+Dark Blade|Gamepass|1.28B|8|Stable|2
+Legendary Scroll|Gamepass|770M|4|Overpaid|2
++1 Fruit Storage|Gamepass|580M|9|High|2
+2x Mastery|Gamepass|480M|8|High|2
+2x Money|Gamepass|480M|8|Stable|2
+2x Boss Drops|Gamepass|390M|5|Stable|2
+Fast Boats|Gamepass|390M|6|Very hot|2`;
 const VM={K:1e3,M:1e6,B:1e9};
 const VD=VF.split("\n").map(l=>{const a=l.split("|");return{n:a[0],r:a[1],v:parseFloat(a[2])*VM[a[2].slice(-1)],d:a[3]==="?"?null:+a[3],t:a[4],s:+a[5]}});
 const fm=n=>n>=1e9?+(n/1e9).toFixed(2)+"B":n>=1e6?+(n/1e6).toFixed(2)+"M":n>=1e3?+(n/1e3).toFixed(2)+"K":String(Math.round(n));
-function vlist(){const q=norm($("vq").value),o=$("vs").value;const fl=$("vf").value,a=VD.filter(e=>(!q||norm(e.n).includes(q))&&(fl==="a"||(fl==="l")===(e.r==="Limited")));
+function vlist(){const q=norm($("vq").value),o=$("vs").value;const fl=$("vf").value,a=VD.filter(e=>(!q||norm(e.n).includes(q))&&(fl==="a"||fl===(e.r==="Limited"?"l":e.r==="Gamepass"?"g":"f")));
   a.sort((x,y)=>o==="n"?x.n.localeCompare(y.n):o==="d"?((y.d===null?-1:y.d)-(x.d===null?-1:x.d))||y.v-x.v:y.v-x.v);
   $("vlist").innerHTML='<div class="vh"><span>Fruit</span><span>Value</span><span>Demande</span></div>'+(a.map(e=>`<div class="vrow"><div><b data-nt>${e.n}</b><small data-nt>${e.r}${e.t!=="-"?" · "+e.t:""}</small></div><span>${fm(e.v)}${e.s===2?"*":""}</span><span class="dm">${e.d===null?"?":e.d+"/10"}<i style="width:${(e.d||0)*10}%"></i></span></div>`).join("")||'<p class="bsub">Aucun résultat.</p>')}
 const TR={a:[],b:[]};
-(function(){const o=VD.map((e,i)=>i).sort((x,y)=>VD[y].v-VD[x].v).map(i=>`<option value="${i}">${VD[i].n} (${fm(VD[i].v)})</option>`).join("");$("va").innerHTML=o;$("vb").innerHTML=o})();
+function vopts(){const keep=[$("va").value,$("vb").value];const o=VD.map((e,i)=>i).sort((x,y)=>VD[y].v-VD[x].v).map(i=>`<option value="${i}">${VD[i].n} (${fm(VD[i].v)})</option>`).join("");$("va").innerHTML=o;$("vb").innerHTML=o;if(keep[0])$("va").value=keep[0];if(keep[1])$("vb").value=keep[1]}vopts();
 function vtr(){["a","b"].forEach(k=>{const n=TR[k].reduce((s,x)=>s+x.q,0);$("l"+k).innerHTML=(TR[k].map((x,j)=>`<div class="ti"><span data-nt>${x.q>1?x.q+" × ":""}${VD[x.i].n}</span><span>${fm(VD[x.i].v*x.q)}</span><button data-k="${k}" data-j="${j}">×</button></div>`).join("")||'<p class="bsub">Aucun fruit.</p>')+'<div class="tc">'+n+'/4</div>';$("b"+k).disabled=n>=4});
   const S=k=>TR[k].reduce((s,x)=>s+VD[x.i].v*x.q,0),D=k=>{let s=0,n=0;TR[k].forEach(x=>{if(VD[x.i].d!==null){s+=VD[x.i].d*x.q;n+=x.q}});return n?s/n:null};
   const a=S("a"),b=S("b"),r=$("vres");
@@ -482,6 +491,8 @@ $("iks").onclick=()=>{const v=$("ik").value.trim();if(v){try{localStorage.setIte
 $("ikd").onclick=()=>{try{localStorage.removeItem("bfh_dskey")}catch(e){}$("ik").value="";ikn()};
 $("isb").onclick=iask;$("iq").onkeydown=e=>{if(e.key==="Enter")iask()};
 ikn();iadd("Pose-moi une question sur Blox Fruits : fruits, quêtes, bounty, PvP, trades...","a");
+try{fetch("img/index.json").then(r=>r.ok?r.json():{}).then(m=>{DATA.forEach(e=>{if(m[e.n])e.i="img/"+m[e.n]});render();if(/^#f\d+$/.test(location.hash))route()}).catch(()=>{})}catch(e){}
+try{fetch("values.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.items)return;Object.keys(j.items).forEach(k=>{const it=j.items[k],x=VD.find(e=>norm(e.n)===norm(k));if(!(it.v>0))return;if(x){x.v=it.v;x.d=it.d==null?x.d:it.d;if(it.t)x.t=it.t;x.s=1}else VD.push({n:k,r:it.k==="l"?"Limited":it.k==="g"?"Gamepass":"Fruit",v:it.v,d:it.d==null?null:it.d,t:it.t||"-",s:1})});if(j.updated){const d=new Date(j.updated);if(!isNaN(d))$("vup").textContent="Values mises à jour automatiquement le "+d.toLocaleDateString("fr-FR")+" à "+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+" (source : bloxfruitsvalues.com)."}vopts();vlist();vtr()}).catch(()=>{})}catch(e){}
 const LG="en|English|English;zh|中文|Chinese (Mandarin);hi|हिन्दी|Hindi;es|Español|Spanish;fr|Français|French;ar|العربية|Arabic;bn|বাংলা|Bengali;pt|Português|Portuguese;ru|Русский|Russian;ur|اردو|Urdu;id|Bahasa Indonesia|Indonesian;de|Deutsch|German;ja|日本語|Japanese;sw|Kiswahili|Swahili;mr|मराठी|Marathi;te|తెలుగు|Telugu;tr|Türkçe|Turkish;ta|தமிழ்|Tamil;yue|粤語|Cantonese;vi|Tiếng Việt|Vietnamese;ko|한국어|Korean;it|Italiano|Italian;th|ไทย|Thai;gu|ગુજરાતી|Gujarati;fa|فارسی|Persian;pl|Polski|Polish;uk|Українська|Ukrainian;ml|മലയാളം|Malayalam;kn|ಕನ್ನಡ|Kannada;or|ଓଡ଼ିଆ|Odia;my|မြန်မာ|Burmese;pa|ਪੰਜਾਬੀ|Punjabi;ro|Română|Romanian;nl|Nederlands|Dutch;ha|Hausa|Hausa;am|አማርኛ|Amharic;yo|Yorùbá|Yoruba;ig|Igbo|Igbo;uz|Oʻzbekcha|Uzbek;ps|پښتو|Pashto;ne|नेपाली|Nepali;si|සිංහල|Sinhala;km|ខ្មែរ|Khmer;el|Ελληνικά|Greek;cs|Čeština|Czech;sv|Svenska|Swedish;hu|Magyar|Hungarian;he|עברית|Hebrew;az|Azərbaycanca|Azerbaijani;sr|Српски|Serbian;bg|Български|Bulgarian;be|Беларуская|Belarusian;kk|Қазақша|Kazakh;fi|Suomi|Finnish;da|Dansk|Danish;no|Norsk|Norwegian;sk|Slovenčina|Slovak;hr|Hrvatski|Croatian;ca|Català|Catalan;tl|Filipino|Filipino (Tagalog);ms|Bahasa Melayu|Malay;so|Soomaali|Somali;zu|isiZulu|Zulu;xh|isiXhosa|Xhosa;af|Afrikaans|Afrikaans;mg|Malagasy|Malagasy;lo|ລາວ|Lao;mn|Монгол|Mongolian;ka|ქართული|Georgian;hy|Հայերեն|Armenian;sq|Shqip|Albanian;lt|Lietuvių|Lithuanian;lv|Latviešu|Latvian;et|Eesti|Estonian;sl|Slovenščina|Slovenian;mk|Македонски|Macedonian;bs|Bosanski|Bosnian;is|Íslenska|Icelandic;ga|Gaeilge|Irish;cy|Cymraeg|Welsh;eu|Euskara|Basque;gl|Galego|Galician;mt|Malti|Maltese;lb|Lëtzebuergesch|Luxembourgish;ku|Kurdî|Kurdish;tg|Тоҷикӣ|Tajik;ky|Кыргызча|Kyrgyz;tk|Türkmençe|Turkmen;ti|ትግርኛ|Tigrinya;rw|Kinyarwanda|Kinyarwanda;sn|chiShona|Shona;ny|Chichewa|Chichewa;ht|Kreyòl ayisyen|Haitian Creole;qu|Runasimi|Quechua;sd|سنڌي|Sindhi;as|অসমীয়া|Assamese;eo|Esperanto|Esperanto;la|Latina|Latin;aeb|تونسي|Tunisian Arabic;kab|Taqbaylit|Kabyle";
 const LANGS=LG.split(";").map(s=>s.split("|"));
 let lang="fr",busy=false,again=false,samp,tm;const CC={};
