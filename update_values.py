@@ -102,10 +102,62 @@ def from_json(html):
             pass
     return acc
 
+def from_raw(html):
+    """Cherche des objets JSON meme caches dans le code de la page (Next.js, etc.)."""
+    s = html.replace('\\"', '"').replace('\\\\', '\\')
+    out = {}
+    for m in re.finditer(r'"(?:name|title)":\s*"([^"\\]{2,40})"', s):
+        name = m.group(1)
+        if not ok_name(name) or name in out:
+            continue
+        seg = s[m.end(): m.end() + 600]
+        vm = re.search(r'"(?:value|currentValue|current_value|regularValue|physicalValue|price)":\s*"?([\d.,]+\s*[KMBT]?)"?', seg, re.I)
+        if not vm:
+            continue
+        v = parse_val(vm.group(1))
+        if v is None:
+            continue
+        dm = re.search(r'"demand":\s*"?(\d+)"?', seg, re.I)
+        out[name] = {"v": v, "d": int(dm.group(1)) if dm else None, "t": None}
+    return out
+
 def parse(html):
-    a, b = from_json(html), from_text(html)
-    b.update(a)  # le JSON a la priorite
-    return b
+    r = from_raw(html)
+    r.update(from_text(html))
+    r.update(from_json(html))  # le JSON propre a la priorite
+    return r
+
+ROOT = "https://bloxfruitsvalues.com"
+
+def api_paths(html):
+    p = set(re.findall(r'["\'`](/api/[A-Za-z0-9_\-/.?=&%]+)["\'`]', html))
+    p |= set(re.findall(r'["\'`](https://[A-Za-z0-9_.\-]+/api/[A-Za-z0-9_\-/.?=&%]+)["\'`]', html))
+    return sorted(p)
+
+def discover(html):
+    """Si la page ne contient pas les values, cherche les adresses d'API qu'elle appelle."""
+    acc = {}
+    for p in api_paths(html)[:10]:
+        url = p if p.startswith("http") else ROOT + p
+        try:
+            walk(json.loads(get(url)), acc)
+            print("[diag] API lue :", url, "->", len(acc), "elements au total")
+        except Exception as e:
+            print("[diag] API illisible :", url, e)
+    return acc
+
+def diagnose(url, html):
+    t = re.search(r"<title>(.*?)</title>", html, re.S | re.I)
+    print(f"[diag] {url} : {len(html)} octets, titre={t.group(1).strip()[:80] if t else None}")
+    print("[diag] Dough:", html.count("Dough"), "| Value:", html.count("Value"), "| __NEXT_DATA__:", "__NEXT_DATA__" in html,
+          "| __next_f:", html.count("__next_f"), "| api:", api_paths(html)[:5])
+    for w in ("Kitsune", "Dough"):
+        i = html.find(w)
+        if i >= 0:
+            print("[diag] autour de", w, ":", re.sub(r"\s+", " ", html[max(0, i - 150): i + 250]))
+            break
+    else:
+        print("[diag] debut de la page :", re.sub(r"\s+", " ", html[:300]))
 
 def get(url):
     req = urllib.request.Request(url, headers=HEAD)
@@ -126,7 +178,11 @@ def main():
         for n in range(1, MAXPAGES + 1):
             url = BASE + page + ("" if n == 1 else f"?page={n}")
             try:
-                got = parse(get(url))
+                html = get(url)
+                got = parse(html)
+                if not got and n == 1:
+                    diagnose(url, html)
+                    got = discover(html)
             except Exception as e:
                 print("erreur", url, e); break
             new = {k: v for k, v in got.items() if k not in seen}
