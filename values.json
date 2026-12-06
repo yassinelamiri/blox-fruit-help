@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:52:38Z",
+ "updated": "2026-12-06T06:10:44Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -202,7 +202,7 @@
   },
   "Vibes (Frame Break)": {
    "v": 11430000000,
-   "d": 6,
+   "d": null,
    "t": null,
    "k": "l"
   },
@@ -238,7 +238,7 @@
   },
   "Meme-Meme": {
    "v": 6060000000,
-   "d": 7,
+   "d": null,
    "t": null,
    "k": "l"
   },
