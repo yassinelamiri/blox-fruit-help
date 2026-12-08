@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:40:20Z",
+ "updated": "2026-12-08T02:05:30Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -160,7 +160,7 @@
   },
   "Doghouse (Frame Break)": {
    "v": 11550000000,
-   "d": null,
+   "d": 6,
    "t": null,
    "k": "l"
   },
@@ -219,10 +219,10 @@
    "k": "l"
   },
   "Starlight Gravity": {
-   "v": 310000000,
-   "d": 8,
+   "v": 8,
+   "d": null,
    "t": null,
-   "k": "l"
+   "k": "g"
   },
   "Scarlet Ghost": {
    "v": 20000000,
@@ -279,10 +279,10 @@
    "k": "l"
   },
   "Werewolf": {
-   "v": 840000000,
-   "d": 6,
+   "v": 6,
+   "d": null,
    "t": null,
-   "k": "l"
+   "k": "g"
   },
   "Rose Quartz Diamond": {
    "v": 180000000,
