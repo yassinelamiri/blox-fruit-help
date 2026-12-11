@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:23:21Z",
+ "updated": "2026-12-11T08:57:52Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -177,10 +177,10 @@
    "k": "l"
   },
   "Fiend Yeti": {
-   "v": 1280000000,
-   "d": 8,
+   "v": 8,
+   "d": null,
    "t": null,
-   "k": "l"
+   "k": "g"
   },
   "Galaxy Empyrean Kitsune": {
    "v": 10560000000,
@@ -279,10 +279,10 @@
    "k": "l"
   },
   "Werewolf": {
-   "v": 800000000,
-   "d": 6,
+   "v": 6,
+   "d": null,
    "t": null,
-   "k": "l"
+   "k": "g"
   },
   "Rose Quartz Diamond": {
    "v": 180000000,
