@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:48:20Z",
+ "updated": "2026-12-16T01:58:26Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -315,8 +315,8 @@
    "k": "g"
   },
   "+1 Fruit Storage": {
-   "v": 10,
-   "d": null,
+   "v": 270000000,
+   "d": 10,
    "t": null,
    "k": "g"
   },
