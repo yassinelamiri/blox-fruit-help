@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:06:32Z",
+ "updated": "2026-12-18T21:39:42Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -165,38 +165,38 @@
    "k": "l"
   },
   "Rabid Dog Blade": {
-   "v": 18240000000,
+   "v": 21810000000,
    "d": 6,
    "t": null,
    "k": "l"
   },
   "Dog Blade": {
-   "v": 1650000000,
+   "v": 2100000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Fiend Yeti": {
-   "v": 8,
-   "d": null,
+   "v": 1360000000,
+   "d": 7,
    "t": null,
-   "k": "g"
+   "k": "l"
   },
   "Galaxy Empyrean Kitsune": {
-   "v": 10560000000,
+   "v": 10980000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Ember West Dragon": {
-   "v": 7680000000,
+   "v": 8250000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Crimson Empyrean Kitsune": {
-   "v": 8220000000,
-   "d": 10,
+   "v": 8700000000,
+   "d": 9,
    "t": null,
    "k": "l"
   },
@@ -207,20 +207,20 @@
    "k": "l"
   },
   "Arcsteel Magnet": {
-   "v": 2800000000,
-   "d": 8,
+   "v": 3450000000,
+   "d": 7,
    "t": null,
    "k": "l"
   },
   "Runic Fiend": {
-   "v": 2490000000,
-   "d": 9,
+   "v": 2190000000,
+   "d": 7,
    "t": null,
    "k": "l"
   },
   "Starlight Gravity": {
-   "v": 320000000,
-   "d": 8,
+   "v": 570000000,
+   "d": 10,
    "t": null,
    "k": "l"
   },
@@ -243,8 +243,8 @@
    "k": "l"
   },
   "Divine Portal": {
-   "v": 2190000000,
-   "d": 8,
+   "v": 2100000000,
+   "d": 7,
    "t": null,
    "k": "l"
   },
@@ -255,26 +255,26 @@
    "k": "l"
   },
   "Purple Lightning": {
-   "v": 5580000000,
+   "v": 5670000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Red Lightning": {
-   "v": 2160000000,
+   "v": 2040000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Yellow Lightning": {
-   "v": 140000000,
+   "v": 290000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Green Lightning": {
-   "v": 200000000,
-   "d": 8,
+   "v": 330000000,
+   "d": 9,
    "t": null,
    "k": "l"
   },
@@ -286,7 +286,7 @@
   },
   "Rose Quartz Diamond": {
    "v": 180000000,
-   "d": 5,
+   "d": 4,
    "t": null,
    "k": "l"
   },
@@ -343,6 +343,48 @@
    "d": 9,
    "t": null,
    "k": "g"
+  },
+  "Emerald Diamond": {
+   "v": 140000000,
+   "d": 3,
+   "t": null,
+   "k": "l"
+  },
+  "Topaz Diamond": {
+   "v": 10000000,
+   "d": 1,
+   "t": null,
+   "k": "l"
+  },
+  "Ruby Diamond": {
+   "v": 100000000,
+   "d": 3,
+   "t": null,
+   "k": "l"
+  },
+  "Super Spirit Pain": {
+   "v": 3120000000,
+   "d": 7,
+   "t": null,
+   "k": "l"
+  },
+  "Torment Pain": {
+   "v": 80000000,
+   "d": 3,
+   "t": null,
+   "k": "l"
+  },
+  "Sadness Pain": {
+   "v": 720000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Frustration Pain": {
+   "v": 360000000,
+   "d": 5,
+   "t": null,
+   "k": "l"
   }
  }
 }
