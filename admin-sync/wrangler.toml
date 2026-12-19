@@ -1,0 +1,7 @@
+name = "blox-fruit-help-admin-sync"
+main = "worker.js"
+compatibility_date = "2026-12-18"
+
+[[kv_namespaces]]
+binding = "BFH_STATE"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

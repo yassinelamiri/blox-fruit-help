@@ -1,10 +1,10 @@
-name: Publish site and shared Blox Fruits stock
+name: Publish site and Wiki stock
 
 on:
   push:
     branches: [main]
   schedule:
-    # Poll the shared source once each hour to catch Mirage rotations promptly.
+    # Read the public stock page every hour; no provider key is used.
     - cron: "0 * * * *"
   workflow_dispatch:
 
@@ -19,6 +19,7 @@ concurrency:
 
 jobs:
   publish:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -28,28 +29,38 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch shared stock with the private repository secret
-        env:
-          STOCK_API_KEY: ${{ secrets.STOCK_API_KEY }}
+      - name: Install browser scraper
         run: |
-          if [ -z "$STOCK_API_KEY" ]; then
-            echo "::notice::Add STOCK_API_KEY in repository Actions secrets to publish live stock."
-          else
-            python update_stock.py
+          python -m pip install --disable-pip-version-check playwright
+          python -m playwright install --with-deps chromium
+      - name: Read the public Wiki Stock page
+        id: read-stock
+        continue-on-error: true
+        run: python update_stock.py
+      - name: Keep site deployable if the Wiki is temporarily unavailable
+        if: steps.read-stock.outcome != 'success'
+        run: |
+          if [ ! -f stock.json ]; then
+            python - <<'PY'
+            import datetime, json
+            now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
+            with open('stock.json', 'w', encoding='utf-8') as f:
+              json.dump({'updated_at': now, 'source': 'https://blox-fruits.fandom.com/wiki/Stock', 'data': {'unavailable': True, 'normal': [], 'previous_normal': [], 'mirage': [], 'previous_mirage': []}}, f)
+            PY
           fi
-      - name: Save the public stock snapshot
-        if: hashFiles('stock.json') != ''
+      - name: Save public stock snapshot
+        if: steps.read-stock.outcome == 'success'
         run: |
           git config user.name "stock-bot"
           git config user.email "stock-bot@users.noreply.github.com"
           git add stock.json
-          git diff --cached --quiet || (git commit -m "Update shared Blox Fruits stock" && git push)
+          git diff --cached --quiet || (git commit -m "Update public Wiki stock snapshot" && git push)
+      - uses: actions/configure-pages@v5
       - name: Assemble the public site
         run: |
           mkdir -p _site
-          cp index.html wiki_items.json values.json _site/
+          cp index.html wiki_items.json values.json stock.json admin-sync-config.json _site/
           cp -R img _site/img
-          if [ -f stock.json ]; then cp stock.json _site/stock.json; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
