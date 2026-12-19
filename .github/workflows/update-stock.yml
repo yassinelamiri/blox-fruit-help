@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # Deploy site changes every 6 h; fetch stock from the API only twice daily.
-    - cron: "0 */6 * * *"
+    # Poll the shared source once each hour to catch Mirage rotations promptly.
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -34,13 +34,6 @@ jobs:
         run: |
           if [ -z "$STOCK_API_KEY" ]; then
             echo "::notice::Add STOCK_API_KEY in repository Actions secrets to publish live stock."
-          elif [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
-            hour=$(date -u +%H)
-            if [ "$hour" = "00" ] || [ "$hour" = "12" ]; then
-              python update_stock.py
-            else
-              echo "Skipping paid stock API call on the intermediate site-deployment schedule."
-            fi
           else
             python update_stock.py
           fi
