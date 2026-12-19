@@ -13,4 +13,20 @@ Local fruit icons shown on Wiki cards and detail pages. An image is rendered onl
 | `magma.png` | Magma | [RPGStash — Magma Fruit](https://www.rpgstash.com/roblox-store/blox-fruits/) |
 | `dark.webp` | Dark | [Gamersberg — Dark Fruit](https://www.gamersberg.com/blox-fruits/wiki/fruits/dark) |
 
+| File | Wiki entry | Source |
+|---|---|---|
+| `dark-dagger.webp` | Dark Dagger | [Blox Fruits Wiki — Dark Dagger](https://bloxfruitswiki.org/wiki/dark-dagger) |
+| `race-chart.webp` | Race Overview | [Bloxron — Races](https://bloxron.com/blox-fruits/races) |
+| `tushita.png` | Tushita | [RPGStash — Tushita](https://www.rpgstash.com/blog/blox-fruits-how-to-get-tushita-fast) |
+| `hallow-scythe.webp` | Hallow Scythe | [Blox Fruits Wiki — Hallow Scythe](https://bloxfruitswiki.org/wiki/hallow-scythe/) |
+| `skull-guitar.webp` | Skull Guitar | [Blox Fruits Wiki — Skull Guitar](https://bloxfruitswiki.org/wiki/skull-guitar) |
+| `shark-tooth-necklace.webp` | Shark Tooth Necklace | [Blox Fruits Noob Wiki](https://bloxfruits.noob.wiki/accessories/shark-tooth-necklace/) |
+| `gods-chalice.webp` | God's Chalice | [BFFR Wiki — Items](https://bffr.fr/wiki/en/objets) |
+| `ectoplasm.webp` | Ectoplasm | [BFFR Wiki — Items](https://bffr.fr/wiki/en/objets) |
+| `mirror-fractal.webp` | Mirror Fractal | [Blox Fruits Wiki — Mirror Fractal](https://bloxfruitswiki.org/wiki/mirror-fractal/) |
+| `radioactive-material.webp` | Radioactive Material | [Blox Fruits Wiki — Ectoplasm/material index](https://bloxfruitswiki.org/wiki/ectoplasm) |
+| `kabucha.webp` | Kabucha | [Blox Fruits Wiki — Kabucha](https://bloxfruitswiki.org/wiki/kabucha) |
+
 These are game-related assets found in indexed image results. Blox Fruits and the artwork belong to their respective rights holders; replace/remove anything you do not have permission to republish.
+
+Note: Pale Scarf is intentionally left without a mapped image; the available search thumbnails showed a snow effect rather than a reliable item illustration.
