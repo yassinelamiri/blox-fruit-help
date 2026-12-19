@@ -1,6 +1,6 @@
 # Image sources
 
-Local fruit icons shown on Wiki cards and detail pages. An image is rendered only when an entry has a match in `index.json`; all other entries have no image block.
+Local image assets are listed in `index.json`. The app also requests page thumbnails from the Blox Fruits Fandom MediaWiki API (`action=query&prop=pageimages`) for Wiki and Value entries, caches the returned image URLs in each browser, and uses only HTTPS images hosted at `static.wikia.nocookie.net`. Entries without an API thumbnail show a neutral text placeholder (never an emoji).
 
 | File | Wiki entry | Source note |
 |---|---|---|
