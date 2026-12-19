@@ -1,0 +1,65 @@
+name: Publish site and shared Blox Fruits stock
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Deploy site changes every 6 h; fetch stock from the API only twice daily.
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch shared stock with the private repository secret
+        env:
+          STOCK_API_KEY: ${{ secrets.STOCK_API_KEY }}
+        run: |
+          if [ -z "$STOCK_API_KEY" ]; then
+            echo "::notice::Add STOCK_API_KEY in repository Actions secrets to publish live stock."
+          elif [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            hour=$(date -u +%H)
+            if [ "$hour" = "00" ] || [ "$hour" = "12" ]; then
+              python update_stock.py
+            else
+              echo "Skipping paid stock API call on the intermediate site-deployment schedule."
+            fi
+          else
+            python update_stock.py
+          fi
+      - name: Save the public stock snapshot
+        if: hashFiles('stock.json') != ''
+        run: |
+          git config user.name "stock-bot"
+          git config user.email "stock-bot@users.noreply.github.com"
+          git add stock.json
+          git diff --cached --quiet || (git commit -m "Update shared Blox Fruits stock" && git push)
+      - name: Assemble the public site
+        run: |
+          mkdir -p _site
+          cp index.html wiki_items.json values.json _site/
+          cp -R img _site/img
+          if [ -f stock.json ]; then cp stock.json _site/stock.json; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
