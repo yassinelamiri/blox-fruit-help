@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:57:05Z",
+ "updated": "2026-12-20T21:10:55Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -165,13 +165,13 @@
    "k": "l"
   },
   "Rabid Dog Blade": {
-   "v": 24690000000,
-   "d": 6,
+   "v": 25040000000,
+   "d": 7,
    "t": null,
    "k": "l"
   },
   "Dog Blade": {
-   "v": 2130000000,
+   "v": 2150000000,
    "d": 7,
    "t": null,
    "k": "l"
@@ -183,19 +183,19 @@
    "k": "l"
   },
   "Galaxy Empyrean Kitsune": {
-   "v": 11460000000,
+   "v": 11730000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Ember West Dragon": {
-   "v": 8580000000,
+   "v": 8670000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Crimson Empyrean Kitsune": {
-   "v": 9030000000,
+   "v": 9120000000,
    "d": 9,
    "t": null,
    "k": "l"
@@ -207,20 +207,20 @@
    "k": "l"
   },
   "Arcsteel Magnet": {
-   "v": 3450000000,
+   "v": 3540000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Runic Fiend": {
-   "v": 2220000000,
+   "v": 2310000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Starlight Gravity": {
-   "v": 750000000,
-   "d": 10,
+   "v": 800000000,
+   "d": 9,
    "t": null,
    "k": "l"
   },
@@ -243,7 +243,7 @@
    "k": "l"
   },
   "Divine Portal": {
-   "v": 2190000000,
+   "v": 2240000000,
    "d": 7,
    "t": null,
    "k": "l"
@@ -267,13 +267,13 @@
    "k": "l"
   },
   "Yellow Lightning": {
-   "v": 340000000,
+   "v": 390000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Green Lightning": {
-   "v": 370000000,
+   "v": 390000000,
    "d": 9,
    "t": null,
    "k": "l"
@@ -363,7 +363,7 @@
    "k": "l"
   },
   "Super Spirit Pain": {
-   "v": 3150000000,
+   "v": 3210000000,
    "d": 7,
    "t": null,
    "k": "l"
