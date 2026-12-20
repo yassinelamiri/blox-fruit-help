@@ -22,7 +22,9 @@ EXTRACT_JS = r"""() => {
   const listHeading = leafMarkers(byText(t => /^List of Blox Fruits$/i.test(t)))
     .sort((a,b) => clean(a).length - clean(b).length)[0];
   if (!normal || !mirage || lastStocks.length < 2 || !listHeading) {
-    return {error: 'Could not locate the four stock sections in the Wiki page', title: document.title};
+    return {error: 'Could not locate the four stock sections in the Wiki page', title: document.title,
+      headings: all.map(clean).filter(t => /normal|mirage|last stock|list of blox fruits/i.test(t)).slice(0, 20),
+      normal: Boolean(normal), mirage: Boolean(mirage), lastStockCount: lastStocks.length, listHeading: Boolean(listHeading)};
   }
   const fruitLinks = [...document.querySelectorAll('a[href*="/wiki/"]')].filter(a => {
     const images = [...a.querySelectorAll('img')];
@@ -94,11 +96,9 @@ def fetch_stock():
         ))
         try:
             page.goto(STOCK_PAGE, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_function(
-                "document.body && /Normal Dealer/i.test(document.body.innerText) && /Mirage Dealer/i.test(document.body.innerText)",
-                timeout=45000,
-            )
-            page.wait_for_timeout(2500)
+            # Do not wait on fragile label selectors: evaluate the rendered DOM and report
+            # the markers actually present if the Wiki changes its headings or blocks access.
+            page.wait_for_timeout(4000)
             result = page.evaluate(EXTRACT_JS)
         except Exception as exc:
             raise SystemExit(f"Could not read the public Wiki Stock page ({type(exc).__name__}); keeping the previous snapshot.") from None
@@ -106,6 +106,10 @@ def fetch_stock():
             browser.close()
     if not isinstance(result, dict) or result.get("error"):
         detail = result.get("error", "unknown page structure") if isinstance(result, dict) else "invalid response"
+        if isinstance(result, dict):
+            diagnostic = {k: result[k] for k in ("title", "headings", "normal", "mirage", "lastStockCount", "listHeading", "found") if k in result}
+            if diagnostic:
+                detail += " · page markers=" + json.dumps(diagnostic, ensure_ascii=False)
         raise SystemExit(f"Wiki stock extraction failed: {detail}; keeping the previous snapshot.")
     return result
 

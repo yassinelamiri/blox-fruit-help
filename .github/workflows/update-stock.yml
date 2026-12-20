@@ -36,18 +36,15 @@ jobs:
       - name: Read the public Wiki Stock page
         id: read-stock
         continue-on-error: true
-        run: python update_stock.py
+        run: python update_stock.py 2>&1 | tee stock-fetch.log
       - name: Keep site deployable if the Wiki is temporarily unavailable
         if: steps.read-stock.outcome != 'success'
         run: |
           if [ ! -f stock.json ]; then
-            python - <<'PY'
-            import datetime, json
-            now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
-            with open('stock.json', 'w', encoding='utf-8') as f:
-              json.dump({'updated_at': now, 'source': 'https://blox-fruits.fandom.com/wiki/Stock', 'data': {'unavailable': True, 'normal': [], 'previous_normal': [], 'mirage': [], 'previous_mirage': []}}, f)
-            PY
+            python -c "import datetime,json,os; now=datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z'); lines=open('stock-fetch.log',encoding='utf-8').read().strip().splitlines() if os.path.exists('stock-fetch.log') else []; reason=lines[-1][-1000:] if lines else 'Wiki scrape failed'; data={'updated_at':now,'source':'https://blox-fruits.fandom.com/wiki/Stock','data':{'unavailable':True,'unavailable_reason':reason,'normal':[],'previous_normal':[],'mirage':[],'previous_mirage':[]}}; json.dump(data,open('stock.json','w',encoding='utf-8'))"
           fi
+          echo "Wiki read outcome: ${{ steps.read-stock.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f stock-fetch.log ]; then tail -n 5 stock-fetch.log >> "$GITHUB_STEP_SUMMARY"; fi
       - name: Save public stock snapshot
         if: steps.read-stock.outcome == 'success'
         run: |
