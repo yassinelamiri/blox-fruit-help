@@ -45,13 +45,6 @@ jobs:
           fi
           echo "Wiki read outcome: ${{ steps.read-stock.outcome }}" >> "$GITHUB_STEP_SUMMARY"
           if [ -f stock-fetch.log ]; then tail -n 5 stock-fetch.log >> "$GITHUB_STEP_SUMMARY"; fi
-      - name: Save public stock snapshot
-        if: steps.read-stock.outcome == 'success'
-        run: |
-          git config user.name "stock-bot"
-          git config user.email "stock-bot@users.noreply.github.com"
-          git add stock.json
-          git diff --cached --quiet || (git commit -m "Update public Wiki stock snapshot" && git push)
       - uses: actions/configure-pages@v5
       - name: Assemble the public site
         run: |
