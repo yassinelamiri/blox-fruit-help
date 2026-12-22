@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:27:41Z",
+ "updated": "2026-12-22T00:08:00Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -219,8 +219,8 @@
    "k": "l"
   },
   "Starlight Gravity": {
-   "v": 660000000,
-   "d": 7,
+   "v": 510000000,
+   "d": 6,
    "t": null,
    "k": "l"
   },
@@ -267,13 +267,13 @@
    "k": "l"
   },
   "Yellow Lightning": {
-   "v": 450000000,
+   "v": 510000000,
    "d": 10,
    "t": null,
    "k": "l"
   },
   "Green Lightning": {
-   "v": 420000000,
+   "v": 450000000,
    "d": 9,
    "t": null,
    "k": "l"
