@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:08:00Z",
+ "updated": "2026-12-22T13:36:39Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -63,8 +63,8 @@
    "k": "f"
   },
   "Venom": {
-   "v": 100000000,
-   "d": 6,
+   "v": 180000000,
+   "d": 10,
    "t": null,
    "k": "f"
   },
