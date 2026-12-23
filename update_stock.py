@@ -43,6 +43,28 @@ def object_with_id_in_text(text: str, dealer_id: str, decoder):
     return None
 
 
+def _dealer_sides_in_text(text: str, decoder):
+    sides = {}
+    for match in re.finditer(r'"current"\s*:\s*\{', text):
+        start = text.rfind("{", 0, match.start())
+        if start < 0:
+            continue
+        try:
+            value, _ = decoder.raw_decode(text[start:])
+        except json.JSONDecodeError:
+            continue
+        current = value.get("current") if isinstance(value, dict) else None
+        if not isinstance(current, dict) or not isinstance(current.get("items"), list):
+            continue
+        minutes = value.get("everyMinutes")
+        label = str(value.get("id", "") or value.get("name", "")).lower()
+        if minutes == 240 or "normal" in label:
+            sides["normal"] = value
+        elif minutes == 120 or "mirage" in label:
+            sides["mirage"] = value
+    return sides
+
+
 def _snapshot_from_html(html: str):
     flight = _flight_payloads(html)
     decoder = json.JSONDecoder()
@@ -71,6 +93,9 @@ def _snapshot_from_html(html: str):
     for _ in range(4):
         normal = object_with_id_in_text(layer, "normal-dealer", decoder)
         mirage = object_with_id_in_text(layer, "mirage-dealer", decoder)
+        sides = _dealer_sides_in_text(layer, decoder)
+        normal = normal or sides.get("normal")
+        mirage = mirage or sides.get("mirage")
         if normal and mirage and normal.get("current", {}).get("items") and mirage.get("current", {}).get("items"):
             return {"normal": normal, "mirage": mirage, "stale": bool(normal.get("stale") or mirage.get("stale"))}
         next_layer = layer.replace(r'\"', '"')
@@ -126,14 +151,13 @@ def fetch_stock():
     if not snapshot:
         plain_title = re.sub(r"\s+", " ", title).strip()[:100]
         flight = _flight_payloads(html)
-        markers = ("initialSnapshot", "normal", "mirage", "__next_f")
+        markers = ("initialSnapshot", "normal-dealer", "mirage-dealer", "Normal Stock", "everyMinutes", "current", "__next_f")
         diagnostic = {
             "title": plain_title,
             "html_bytes": len(html),
             "flight_chars": len(flight),
             "marker_positions": {m: flight.find(m) for m in markers},
-            "dealer_ids": {m: flight.find(m) for m in ("normal-dealer", "mirage-dealer")},
-            "contexts": {m: flight[max(0, flight.find(m) - 100):flight.find(m) + 1000] for m in ("normal-dealer", "mirage-dealer") if flight.find(m) >= 0},
+            "contexts": {m: flight[max(0, flight.find(m) - 100):flight.find(m) + 1000] for m in ("normal-dealer", "mirage-dealer", "Normal Stock", "everyMinutes") if flight.find(m) >= 0},
             "script_pushes": len(re.findall(r"self\.__next_f\.push\(", html)),
         }
         raise SystemExit(
