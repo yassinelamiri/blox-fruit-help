@@ -43,8 +43,15 @@ jobs:
           if [ ! -f stock.json ]; then
             python -c "import datetime,json,os; now=datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z'); lines=open('stock-fetch.log',encoding='utf-8').read().strip().splitlines() if os.path.exists('stock-fetch.log') else []; reason=lines[-1][-1000:] if lines else 'Wiki scrape produced no stock JSON'; data={'updated_at':now,'source':'https://bloxfruitsvalues.com/stock','data':{'unavailable':True,'unavailable_reason':reason,'normal':[],'previous_normal':[],'mirage':[],'previous_mirage':[]}}; json.dump(data,open('stock.json','w',encoding='utf-8'))"
           fi
-          echo "Wiki read outcome: ${{ steps.read-stock.outcome }} · stock.json bytes: $(wc -c < stock.json)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Stock read outcome: ${{ steps.read-stock.outcome }} · stock.json bytes: $(wc -c < stock.json)" >> "$GITHUB_STEP_SUMMARY"
           if [ -f stock-fetch.log ]; then tail -n 5 stock-fetch.log >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Publish changed snapshot to the legacy Pages branch
+        if: steps.read-stock.outcome == 'success'
+        run: |
+          git config user.name "stock-bot"
+          git config user.email "stock-bot@users.noreply.github.com"
+          git add stock.json
+          git diff --cached --quiet || (git commit -m "Update public stock snapshot" && git push)
       - uses: actions/configure-pages@v5
       - name: Assemble the public site
         run: |
