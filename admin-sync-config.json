@@ -1,3 +1,4 @@
 {
-  "workerUrl": ""
+  "workerUrl": "",
+  "googleOAuthClientId": ""
 }
