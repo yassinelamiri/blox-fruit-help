@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:48:06Z",
+ "updated": "2026-12-23T05:01:34Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -117,10 +117,10 @@
    "k": "f"
   },
   "Buddha": {
-   "v": 10000000,
-   "d": 10,
+   "v": 8,
+   "d": null,
    "t": null,
-   "k": "f"
+   "k": "g"
   },
   "Blizzard": {
    "v": 5000000,
@@ -183,16 +183,16 @@
    "k": "l"
   },
   "Galaxy Empyrean Kitsune": {
-   "v": 12150000000,
-   "d": 10,
+   "v": 10,
+   "d": null,
    "t": null,
-   "k": "l"
+   "k": "g"
   },
   "Ember West Dragon": {
-   "v": 9010000000,
-   "d": 9,
+   "v": 9,
+   "d": null,
    "t": null,
-   "k": "l"
+   "k": "g"
   },
   "Crimson Empyrean Kitsune": {
    "v": 9460000000,
