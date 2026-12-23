@@ -53,7 +53,7 @@ jobs:
       - name: Assemble the public site
         run: |
           mkdir -p _site
-          cp index.html wiki_items.json values.json stock.json admin-sync-config.json _site/
+          cp index.html wiki_items.json values.json stock.json admin-sync-config.json AI_KEY_SYNC_SETUP.md _site/
           cp -R img _site/img
       - uses: actions/upload-pages-artifact@v3
         with:
