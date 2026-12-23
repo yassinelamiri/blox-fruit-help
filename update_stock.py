@@ -32,44 +32,59 @@ def _snapshot_from_html(html: str):
     flight = _flight_payloads(html)
     decoder = json.JSONDecoder()
 
-    def objects_for_property(name):
-        pattern = re.compile(r'"' + re.escape(name) + r'"\s*:\s*')
-        for match in pattern.finditer(flight):
-            start = flight.find("{", match.end())
-            if start < 0:
-                continue
+    def object_with_id(dealer_id):
+        token = re.compile(r'"id"\s*:\s*"' + re.escape(dealer_id) + r'"')
+        for match in token.finditer(flight):
+            start = flight.rfind("{", 0, match.start())
+            while start >= 0:
+                try:
+                    value, _ = decoder.raw_decode(flight[start:])
+                except json.JSONDecodeError:
+                    value = None
+                if isinstance(value, dict) and value.get("id") == dealer_id:
+                    return value
+                start = flight.rfind("{", 0, start)
+        return None
+
+    # Older page revisions used initialSnapshot with normal/mirage.fruits.
+    marker = '"initialSnapshot"'
+    pos = flight.find(marker)
+    while pos >= 0:
+        start = flight.find("{", pos + len(marker))
+        if start >= 0:
             try:
-                value, _ = decoder.raw_decode(flight[start:])
-            except json.JSONDecodeError:
-                continue
-            if isinstance(value, dict):
-                yield value
+                candidate, _ = decoder.raw_decode(flight[start:])
+                normal, mirage = candidate.get("normal"), candidate.get("mirage")
+                if (isinstance(normal, dict) and isinstance(normal.get("fruits"), list)
+                        and isinstance(mirage, dict) and isinstance(mirage.get("fruits"), list)):
+                    return candidate
+            except (json.JSONDecodeError, AttributeError, TypeError):
+                pass
+        pos = flight.find(marker, pos + len(marker))
 
-    # Older versions of the public page wrapped these sides in `initialSnapshot`;
-    # its current rendering may serialize the two dealer objects directly instead.
-    for candidate in objects_for_property("initialSnapshot"):
-        normal, mirage = candidate.get("normal"), candidate.get("mirage")
-        if (isinstance(normal, dict) and isinstance(normal.get("fruits"), list)
-                and isinstance(mirage, dict) and isinstance(mirage.get("fruits"), list)):
-            return candidate
-
-    normal = next((obj for obj in objects_for_property("normal") if isinstance(obj.get("fruits"), list)), None)
-    mirage = next((obj for obj in objects_for_property("mirage") if isinstance(obj.get("fruits"), list)), None)
-    if normal and mirage:
-        return {"normal": normal, "mirage": mirage, "stale": False}
+    # Current public page serializes the two dealer snapshots as objects keyed by id.
+    normal = object_with_id("normal-dealer")
+    mirage = object_with_id("mirage-dealer")
+    if normal and mirage and normal.get("current", {}).get("items") and mirage.get("current", {}).get("items"):
+        return {"normal": normal, "mirage": mirage, "stale": bool(normal.get("stale") or mirage.get("stale"))}
     return None
-
 
 def _fruit_rows(side):
     rows = []
-    for fruit in side.get("fruits", []):
+    fruits = side.get("fruits")
+    if not isinstance(fruits, list):
+        fruits = side.get("current", {}).get("items", [])
+    for fruit in fruits:
         if not isinstance(fruit, dict) or not fruit.get("name"):
             continue
-        image = fruit.get("image")
+        image = fruit.get("image") or fruit.get("imageUrl")
+        price = fruit.get("beliPrice")
+        if price is None and isinstance(fruit.get("price"), dict):
+            price = fruit["price"].get("amount")
         rows.append({
             "name": str(fruit["name"]),
             "image": urljoin(STOCK_PAGE, str(image)) if image else "",
-            "price_beli": fruit.get("beliPrice"),
+            "price_beli": price,
             "price_robux": fruit.get("robuxPrice"),
             "rarity": fruit.get("rarity"),
         })
@@ -119,8 +134,12 @@ def fetch_stock():
         "previous_normal": [],
         "mirage": _fruit_rows(snapshot["mirage"]),
         "previous_mirage": [],
-        "normal_resets_at": snapshot["normal"].get("window", {}).get("resetsAt"),
-        "mirage_resets_at": snapshot["mirage"].get("window", {}).get("resetsAt"),
+        "normal_resets_at": (snapshot["normal"].get("window", {}).get("resetsAt")
+                             or snapshot["normal"].get("current", {}).get("endsAt")
+                             or snapshot["normal"].get("next", {}).get("at")),
+        "mirage_resets_at": (snapshot["mirage"].get("window", {}).get("resetsAt")
+                             or snapshot["mirage"].get("current", {}).get("endsAt")
+                             or snapshot["mirage"].get("next", {}).get("at")),
         "source_stale": bool(snapshot.get("stale", False)),
     }
     if not data["normal"] or not data["mirage"]:
