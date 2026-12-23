@@ -117,6 +117,14 @@ def main():
         "source": STOCK_PAGE,
         "data": stocks,
     }
+    # Keep the published snapshot stable between rotations; that lets the Actions
+    # workflow push only when the actual inventory changes, not once every hour.
+    try:
+        previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        if previous.get("data") == stocks and previous.get("updated_at"):
+            snapshot["updated_at"] = previous["updated_at"]
+    except (OSError, json.JSONDecodeError, AttributeError):
+        pass
     text = json.dumps(snapshot, ensure_ascii=False, separators=(",", ":")) + "\n"
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=OUTPUT.parent, delete=False) as tmp:
         tmp.write(text)
