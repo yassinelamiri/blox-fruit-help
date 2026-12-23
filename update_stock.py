@@ -90,8 +90,9 @@ def _snapshot_from_html(html: str):
     # Current public page serializes the two dealer snapshots as objects keyed by id.
     # Some page chunks carry a second JSON string layer, so progressively decode escaped quotes.
     layer = flight
-    for _ in range(4):
-        normal = object_with_id_in_text(layer, "normal-dealer", decoder)
+    for _ in range(12):
+        normal = (object_with_id_in_text(layer, "normal-dealer", decoder)
+                  or object_with_id_in_text(layer, "blox-fruit-dealer", decoder))
         mirage = object_with_id_in_text(layer, "mirage-dealer", decoder)
         sides = _dealer_sides_in_text(layer, decoder)
         normal = normal or sides.get("normal")
