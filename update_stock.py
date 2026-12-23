@@ -30,21 +30,33 @@ def _flight_payloads(html: str) -> str:
 
 def _snapshot_from_html(html: str):
     flight = _flight_payloads(html)
-    marker = '"initialSnapshot"'
-    pos = flight.find(marker)
     decoder = json.JSONDecoder()
-    while pos >= 0:
-        start = flight.find("{", pos + len(marker))
-        if start >= 0:
+
+    def objects_for_property(name):
+        pattern = re.compile(r'"' + re.escape(name) + r'"\s*:\s*')
+        for match in pattern.finditer(flight):
+            start = flight.find("{", match.end())
+            if start < 0:
+                continue
             try:
-                candidate, _ = decoder.raw_decode(flight[start:])
-                normal, mirage = candidate.get("normal"), candidate.get("mirage")
-                if (isinstance(normal, dict) and isinstance(normal.get("fruits"), list)
-                        and isinstance(mirage, dict) and isinstance(mirage.get("fruits"), list)):
-                    return candidate
-            except (json.JSONDecodeError, AttributeError, TypeError):
-                pass
-        pos = flight.find(marker, pos + len(marker))
+                value, _ = decoder.raw_decode(flight[start:])
+            except json.JSONDecodeError:
+                continue
+            if isinstance(value, dict):
+                yield value
+
+    # Older versions of the public page wrapped these sides in `initialSnapshot`;
+    # its current rendering may serialize the two dealer objects directly instead.
+    for candidate in objects_for_property("initialSnapshot"):
+        normal, mirage = candidate.get("normal"), candidate.get("mirage")
+        if (isinstance(normal, dict) and isinstance(normal.get("fruits"), list)
+                and isinstance(mirage, dict) and isinstance(mirage.get("fruits"), list)):
+            return candidate
+
+    normal = next((obj for obj in objects_for_property("normal") if isinstance(obj.get("fruits"), list)), None)
+    mirage = next((obj for obj in objects_for_property("mirage") if isinstance(obj.get("fruits"), list)), None)
+    if normal and mirage:
+        return {"normal": normal, "mirage": mirage, "stale": False}
     return None
 
 
@@ -95,6 +107,7 @@ def fetch_stock():
             "html_bytes": len(html),
             "flight_chars": len(flight),
             "marker_positions": {m: flight.find(m) for m in markers},
+            "contexts": {m: flight[max(0, flight.find(m) - 100):flight.find(m) + 700] for m in ("normal", "mirage") if flight.find(m) >= 0},
             "script_pushes": len(re.findall(r"self\.__next_f\.push\(", html)),
         }
         raise SystemExit(
