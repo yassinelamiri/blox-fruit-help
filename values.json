@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:13:58Z",
+ "updated": "2026-12-23T22:38:12Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -267,8 +267,8 @@
    "k": "l"
   },
   "Yellow Lightning": {
-   "v": 590000000,
-   "d": 10,
+   "v": 540000000,
+   "d": 7,
    "t": null,
    "k": "l"
   },
