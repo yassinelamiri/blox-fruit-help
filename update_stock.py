@@ -28,23 +28,26 @@ def _flight_payloads(html: str) -> str:
     return "".join(chunks)
 
 
+def object_with_id_in_text(text: str, dealer_id: str, decoder):
+    token = re.compile(r'"id"\s*:\s*"' + re.escape(dealer_id) + r'"')
+    for match in token.finditer(text):
+        start = text.rfind("{", 0, match.start())
+        while start >= 0:
+            try:
+                value, _ = decoder.raw_decode(text[start:])
+            except json.JSONDecodeError:
+                value = None
+            if isinstance(value, dict) and value.get("id") == dealer_id:
+                return value
+            start = text.rfind("{", 0, start)
+    return None
+
+
 def _snapshot_from_html(html: str):
     flight = _flight_payloads(html)
     decoder = json.JSONDecoder()
 
-    def object_with_id(dealer_id):
-        token = re.compile(r'"id"\s*:\s*"' + re.escape(dealer_id) + r'"')
-        for match in token.finditer(flight):
-            start = flight.rfind("{", 0, match.start())
-            while start >= 0:
-                try:
-                    value, _ = decoder.raw_decode(flight[start:])
-                except json.JSONDecodeError:
-                    value = None
-                if isinstance(value, dict) and value.get("id") == dealer_id:
-                    return value
-                start = flight.rfind("{", 0, start)
-        return None
+
 
     # Older page revisions used initialSnapshot with normal/mirage.fruits.
     marker = '"initialSnapshot"'
@@ -63,10 +66,17 @@ def _snapshot_from_html(html: str):
         pos = flight.find(marker, pos + len(marker))
 
     # Current public page serializes the two dealer snapshots as objects keyed by id.
-    normal = object_with_id("normal-dealer")
-    mirage = object_with_id("mirage-dealer")
-    if normal and mirage and normal.get("current", {}).get("items") and mirage.get("current", {}).get("items"):
-        return {"normal": normal, "mirage": mirage, "stale": bool(normal.get("stale") or mirage.get("stale"))}
+    # Some page chunks carry a second JSON string layer, so progressively decode escaped quotes.
+    layer = flight
+    for _ in range(4):
+        normal = object_with_id_in_text(layer, "normal-dealer", decoder)
+        mirage = object_with_id_in_text(layer, "mirage-dealer", decoder)
+        if normal and mirage and normal.get("current", {}).get("items") and mirage.get("current", {}).get("items"):
+            return {"normal": normal, "mirage": mirage, "stale": bool(normal.get("stale") or mirage.get("stale"))}
+        next_layer = layer.replace(r'\"', '"')
+        if next_layer == layer:
+            break
+        layer = next_layer
     return None
 
 def _fruit_rows(side):
@@ -122,7 +132,8 @@ def fetch_stock():
             "html_bytes": len(html),
             "flight_chars": len(flight),
             "marker_positions": {m: flight.find(m) for m in markers},
-            "contexts": {m: flight[max(0, flight.find(m) - 100):flight.find(m) + 700] for m in ("normal", "mirage") if flight.find(m) >= 0},
+            "dealer_ids": {m: flight.find(m) for m in ("normal-dealer", "mirage-dealer")},
+            "contexts": {m: flight[max(0, flight.find(m) - 100):flight.find(m) + 1000] for m in ("normal-dealer", "mirage-dealer") if flight.find(m) >= 0},
             "script_pushes": len(re.findall(r"self\.__next_f\.push\(", html)),
         }
         raise SystemExit(
