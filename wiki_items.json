@@ -89,7 +89,7 @@
   {"n":"Sweet Chalice","c":"Items","d":"Calice utilisé pour invoquer Dough King.","h":"Fabriqué avec un God's Chalice et du Conjured Cocoa au Sea 3.","u":"Permet d'invoquer Dough King."},
   {"n":"Raid Chip","c":"Items","d":"Puce nécessaire pour lancer un raid de fruit.","h":"Achetable auprès du Mysterious Scientist après avoir atteint le niveau requis.","u":"Lance un raid et permet d'éveiller certains fruits.","a":["microchip","chip raid"]},
   {"n":"Red Key","c":"Items","d":"Clé rouge associée au raid Dough King.","h":"Peut être obtenue en battant Dough King au Sea 3.","u":"Ouvre la porte du Sweet Chalice Room."},
-  {"n":"Blue Gear","c":"Items","d":"Engrenage bleu caché sur Mirage Island.","h":"Cherche-le sur Mirage Island pendant une pleine lune, au Sea 3.","u":"Requis pour débloquer la race Cyborg V4."},
+  {"n":"Blue Gear","c":"Items","d":"Objet caché lié au puzzle Race Awakening V4.","h":"À chercher sur Mirage Island au Sea 3 pendant une pleine lune.","u":"Étape du déblocage Race Awakening V4; ne le confonds pas avec un équipement échangeable."},
   {"n":"Mirror Fractal","c":"Matériaux","d":"Fragment de miroir lié à Dough King.","h":"Peut être obtenu en battant Dough King au Sea 3.","u":"Requis pour la quête de race V4 sur Mirage Island."},
   {"n":"Fire Essence","c":"Items","d":"Essence rare associée au Dragon Talon.","h":"Peut être obtenue auprès du Death King au Haunted Castle.","u":"Utilisée pour apprendre le Dragon Talon."},
   {"n":"Tushita Torch","c":"Items","d":"Torche de quête utilisée pour l'épreuve de Tushita.","h":"S'allume pendant la quête de la Tushita à Hydra Island.","u":"Permet de terminer l'épreuve menant à Longma."},
