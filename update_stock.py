@@ -88,9 +88,18 @@ def fetch_stock():
     snapshot = _snapshot_from_html(html)
     if not snapshot:
         plain_title = re.sub(r"\s+", " ", title).strip()[:100]
+        flight = _flight_payloads(html)
+        markers = ("initialSnapshot", "normal", "mirage", "__next_f")
+        diagnostic = {
+            "title": plain_title,
+            "html_bytes": len(html),
+            "flight_chars": len(flight),
+            "marker_positions": {m: flight.find(m) for m in markers},
+            "script_pushes": len(re.findall(r"self\.__next_f\.push\(", html)),
+        }
         raise SystemExit(
             "Could not find the live stock snapshot in the public page; "
-            f"page title={plain_title!r}. The source may be challenging automated access or may have changed."
+            f"page diagnostics={json.dumps(diagnostic, ensure_ascii=False)}."
         )
     data = {
         "normal": _fruit_rows(snapshot["normal"]),
