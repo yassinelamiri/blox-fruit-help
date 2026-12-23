@@ -53,8 +53,7 @@ def _dealer_sides_in_text(text: str, decoder):
             value, _ = decoder.raw_decode(text[start:])
         except json.JSONDecodeError:
             continue
-        current = value.get("current") if isinstance(value, dict) else None
-        if not isinstance(current, dict) or not isinstance(current.get("items"), list):
+        if not isinstance(value, dict) or not isinstance(_dealer_items(value), list):
             continue
         minutes = value.get("everyMinutes")
         label = str(value.get("id", "") or value.get("name", "")).lower()
@@ -97,7 +96,7 @@ def _snapshot_from_html(html: str):
         sides = _dealer_sides_in_text(layer, decoder)
         normal = normal or sides.get("normal")
         mirage = mirage or sides.get("mirage")
-        if normal and mirage and normal.get("current", {}).get("items") and mirage.get("current", {}).get("items"):
+        if normal and mirage and _dealer_items(normal) and _dealer_items(mirage):
             return {"normal": normal, "mirage": mirage, "stale": bool(normal.get("stale") or mirage.get("stale"))}
         next_layer = layer.replace(r'\"', '"')
         if next_layer == layer:
@@ -105,11 +104,19 @@ def _snapshot_from_html(html: str):
         layer = next_layer
     return None
 
+def _dealer_items(side):
+    """Return inventory from either observed dealer response layout."""
+    fruits = side.get("items")
+    if not isinstance(fruits, list):
+        fruits = side.get("current", {}).get("items")
+    return fruits if isinstance(fruits, list) else []
+
+
 def _fruit_rows(side):
     rows = []
     fruits = side.get("fruits")
     if not isinstance(fruits, list):
-        fruits = side.get("current", {}).get("items", [])
+        fruits = _dealer_items(side)
     for fruit in fruits:
         if not isinstance(fruit, dict) or not fruit.get("name"):
             continue
