@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:09:09Z",
+ "updated": "2026-12-24T13:23:29Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -63,8 +63,8 @@
    "k": "f"
   },
   "Venom": {
-   "v": 240000000,
-   "d": 10,
+   "v": 220000000,
+   "d": 8,
    "t": null,
    "k": "f"
   },
@@ -165,38 +165,38 @@
    "k": "l"
   },
   "Rabid Dog Blade": {
-   "v": 26690000000,
+   "v": 26100000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Dog Blade": {
-   "v": 2120000000,
+   "v": 2070000000,
    "d": 8,
    "t": null,
    "k": "l"
   },
   "Fiend Yeti": {
-   "v": 1390000000,
+   "v": 1300000000,
    "d": 7,
    "t": null,
    "k": "l"
   },
   "Galaxy Empyrean Kitsune": {
-   "v": 10,
+   "v": 8,
    "d": null,
    "t": null,
    "k": "g"
   },
   "Ember West Dragon": {
-   "v": 9,
+   "v": 8,
    "d": null,
    "t": null,
    "k": "g"
   },
   "Crimson Empyrean Kitsune": {
-   "v": 9580000000,
-   "d": 9,
+   "v": 9000000000,
+   "d": 8,
    "t": null,
    "k": "l"
   },
@@ -207,20 +207,20 @@
    "k": "l"
   },
   "Arcsteel Magnet": {
-   "v": 3690000000,
+   "v": 3540000000,
    "d": 8,
    "t": null,
    "k": "l"
   },
   "Runic Fiend": {
-   "v": 2490000000,
+   "v": 2550000000,
    "d": 8,
    "t": null,
    "k": "l"
   },
   "Starlight Gravity": {
    "v": 420000000,
-   "d": 6,
+   "d": 7,
    "t": null,
    "k": "l"
   },
@@ -232,7 +232,7 @@
   },
   "Lime Blade": {
    "v": 10000000,
-   "d": 2,
+   "d": 1,
    "t": null,
    "k": "l"
   },
@@ -243,7 +243,7 @@
    "k": "l"
   },
   "Divine Portal": {
-   "v": 2370000000,
+   "v": 2400000000,
    "d": 8,
    "t": null,
    "k": "l"
@@ -255,7 +255,7 @@
    "k": "l"
   },
   "Purple Lightning": {
-   "v": 5950000000,
+   "v": 6000000000,
    "d": 8,
    "t": null,
    "k": "l"
@@ -267,14 +267,14 @@
    "k": "l"
   },
   "Yellow Lightning": {
-   "v": 540000000,
-   "d": 7,
+   "v": 430000000,
+   "d": 6,
    "t": null,
    "k": "l"
   },
   "Green Lightning": {
-   "v": 510000000,
-   "d": 9,
+   "v": 460000000,
+   "d": 7,
    "t": null,
    "k": "l"
   },
@@ -352,7 +352,7 @@
   },
   "Topaz Diamond": {
    "v": 15000000,
-   "d": 1,
+   "d": 2,
    "t": null,
    "k": "l"
   },
@@ -363,7 +363,7 @@
    "k": "l"
   },
   "Super Spirit Pain": {
-   "v": 3340000000,
+   "v": 3400000000,
    "d": 8,
    "t": null,
    "k": "l"
