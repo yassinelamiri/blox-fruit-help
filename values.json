@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:23:29Z",
+ "updated": "2026-12-24T22:33:07Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -64,7 +64,7 @@
   },
   "Venom": {
    "v": 220000000,
-   "d": 8,
+   "d": 7,
    "t": null,
    "k": "f"
   },
@@ -383,6 +383,48 @@
   "Frustration Pain": {
    "v": 360000000,
    "d": 5,
+   "t": null,
+   "k": "l"
+  },
+  "Frostbound North Dragon": {
+   "v": 11640000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Ravenous Hydra Venom": {
+   "v": 4590000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Snow Leopard Tiger": {
+   "v": 3300000000,
+   "d": 9,
+   "t": null,
+   "k": "l"
+  },
+  "Daydream Portal": {
+   "v": 1080000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Sundown Dark": {
+   "v": 280000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Moonstone Ice": {
+   "v": 210000000,
+   "d": 6,
+   "t": null,
+   "k": "l"
+  },
+  "Bluesteel Rocket": {
+   "v": 20000000,
+   "d": 3,
    "t": null,
    "k": "l"
   }
