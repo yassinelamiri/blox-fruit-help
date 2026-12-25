@@ -1,0 +1,51 @@
+[
+  {
+    "id": "fruit-venom",
+    "title": "Venom",
+    "kind": "fruit",
+    "aliases": ["Venom Fruit", "venom fruit rework", "venom rework", "venom v2"],
+    "summary": "Arbre de connaissance Venom. Les chemins Base/V1 et Rework/V2 sont séparés pour empêcher de mélanger les informations d'anciennes versions.",
+    "unlock": "Fruit mythique; cette fiche ne documente pas son obtention.",
+    "cost": "Non documenté ici.",
+    "source": "Arbre local Blox Fruits Help",
+    "status": "verified",
+    "children": [
+      {
+        "id": "venom-classic",
+        "title": "Base / kit classique (V1)",
+        "kind": "version",
+        "aliases": ["venom classique", "old venom", "venom before rework"],
+        "summary": "Repères de maîtrise du kit classique uniquement. Ne pas réutiliser ces noms comme faits du Rework/V2.",
+        "unlock": "Équiper Venom; les attaques classiques se débloquent par maîtrise.",
+        "cost": "Pas de coût d'achat par attaque indiqué dans cette fiche.",
+        "source": "Données de référence du kit classique; à recontrôler si le jeu a été mis à jour.",
+        "status": "needs-review",
+        "children": [
+          {"id":"venom-classic-z","title":"Z — Venomous Assault","kind":"move","aliases":["classic venom first move","premier move venom classique"],"summary":"Attaque Z du kit classique.","unlock":"Maîtrise 1 de Venom.","cost":"Aucun achat séparé indiqué; débloquée par maîtrise.","source":"Repère du kit classique; vérifier en jeu après mise à jour.","status":"needs-review","children":[]},
+          {"id":"venom-classic-x","title":"X — Noxious Shot","kind":"move","aliases":[],"summary":"Attaque X du kit classique.","unlock":"Maîtrise 50 de Venom.","cost":"Aucun achat séparé indiqué; débloquée par maîtrise.","source":"Repère du kit classique; vérifier en jeu après mise à jour.","status":"needs-review","children":[]},
+          {"id":"venom-classic-c","title":"C — Toxic Fog","kind":"move","aliases":[],"summary":"Attaque C du kit classique.","unlock":"Maîtrise 100 de Venom.","cost":"Aucun achat séparé indiqué; débloquée par maîtrise.","source":"Repère du kit classique; vérifier en jeu après mise à jour.","status":"needs-review","children":[]},
+          {"id":"venom-classic-f","title":"F — Serpent's Wrath","kind":"move","aliases":[],"summary":"Attaque F du kit classique.","unlock":"Maîtrise 200 de Venom.","cost":"Aucun achat séparé indiqué; débloquée par maîtrise.","source":"Repère du kit classique; vérifier en jeu après mise à jour.","status":"needs-review","children":[]},
+          {"id":"venom-classic-v","title":"V — Transformation","kind":"move","aliases":[],"summary":"Transformation du kit classique.","unlock":"Maîtrise 300 de Venom.","cost":"Aucun achat séparé indiqué; débloquée par maîtrise.","source":"Repère du kit classique; vérifier en jeu après mise à jour.","status":"needs-review","children":[]}
+        ]
+      },
+      {
+        "id": "venom-rework-v2",
+        "title": "Rework / V2",
+        "kind": "version",
+        "aliases": ["venom rework v2", "venom v2 rework", "venom 2"],
+        "summary": "Branche séparée pour le Rework/V2. Les noms, conditions et prix doivent être confirmés avant d'être présentés comme certains.",
+        "unlock": "À confirmer dans le jeu; ne pas inventer le prérequis.",
+        "cost": "À confirmer; ne pas inventer de prix ni de monnaie.",
+        "source": "À ajouter par l'admin après vérification en jeu ou auprès d'une source fiable.",
+        "status": "needs-review",
+        "children": [
+          {"id":"venom-v2-z","title":"Z — Premier move (nom à confirmer)","kind":"move","aliases":["premier move venom v2","premier move du venom rework","first venom rework move","first move venom v2","z venom rework"],"summary":"Emplacement du premier move pour que l'IA le retrouve; son nom et ses détails ne sont pas encore vérifiés.","unlock":"À confirmer. L'IA doit répondre que la fiche n'est pas vérifiée plutôt que de deviner.","cost":"À confirmer — aucun prix fiable enregistré.","source":"À ajouter par l'admin.","status":"needs-review","children":[]},
+          {"id":"venom-v2-x","title":"X — Move 2 (à confirmer)","kind":"move","aliases":["deuxieme move venom v2","second venom rework move","x venom rework"],"summary":"Emplacement réservé; nom et effet à confirmer.","unlock":"À confirmer.","cost":"À confirmer.","source":"À ajouter par l'admin.","status":"needs-review","children":[]},
+          {"id":"venom-v2-c","title":"C — Move 3 (à confirmer)","kind":"move","aliases":["troisieme move venom v2","third venom rework move","c venom rework"],"summary":"Emplacement réservé; nom et effet à confirmer.","unlock":"À confirmer.","cost":"À confirmer.","source":"À ajouter par l'admin.","status":"needs-review","children":[]},
+          {"id":"venom-v2-f","title":"F — Move 4 (à confirmer)","kind":"move","aliases":["quatrieme move venom v2","fourth venom rework move","f venom rework"],"summary":"Emplacement réservé; nom et effet à confirmer.","unlock":"À confirmer.","cost":"À confirmer.","source":"À ajouter par l'admin.","status":"needs-review","children":[]},
+          {"id":"venom-v2-v","title":"V — Transformation (à confirmer)","kind":"move","aliases":["venom v2 transformation","venom rework v transformation"],"summary":"Emplacement réservé; formes et condition à confirmer.","unlock":"À confirmer.","cost":"À confirmer.","source":"À ajouter par l'admin.","status":"needs-review","children":[]}
+        ]
+      }
+    ]
+  }
+]

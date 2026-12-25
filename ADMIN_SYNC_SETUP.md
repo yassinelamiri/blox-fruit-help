@@ -1,6 +1,6 @@
 # Synchroniser les modifications Admin sur tous les appareils
 
-Le site GitHub Pages est statique : `localStorage` seul ne peut pas partager des modifications. Le petit Cloudflare Worker de `admin-sync/` sert de stockage commun. Le Wiki et les combos sont publics en lecture; les écritures sont protégées par le code Admin existant, conservé uniquement comme secret Cloudflare et saisi par l'admin à chaque nouvelle session.
+Le site GitHub Pages est statique : `localStorage` seul ne peut pas partager des modifications. Le petit Cloudflare Worker de `admin-sync/` sert de stockage commun. Le Wiki, les combos et le skill tree IA sont publics en lecture; les écritures sont protégées par le code Admin existant, conservé uniquement comme secret Cloudflare et saisi par l'admin à chaque nouvelle session.
 
 ## Configuration unique
 
@@ -11,6 +11,8 @@ Le site GitHub Pages est statique : `localStorage` seul ne peut pas partager des
 5. Configure le code Admin côté serveur : `npx wrangler secret put ADMIN_CODE`, puis saisis le code Admin actuel en respectant exactement sa casse dans le terminal Cloudflare.
 6. Déploie le Worker : `npx wrangler deploy`. Note l'URL `https://...workers.dev` fournie.
 7. Dans `admin-sync-config.json`, renseigne cette URL dans `workerUrl`, puis publie le changement sur GitHub.
+
+Si le Worker est déjà déployé, redéploie aussi sa nouvelle version depuis `admin-sync/` avec `npx wrangler deploy` : cette version ajoute l’endpoint partagé `skill-tree`. Le code Admin reste le même secret Cloudflare.
 
 Après le déploiement, dans chaque appareil admin, entre le même code dans Paramètres → Accès administrateur. Les données sont lues depuis le Worker et chaque ajout, modification ou suppression est envoyé au stockage commun. Les visiteurs n'ont ni clé API ni compte Cloudflare.
 
