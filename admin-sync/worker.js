@@ -1,4 +1,4 @@
-const ALLOWED_KEYS = new Set(["wiki", "kits"]);
+const ALLOWED_KEYS = new Set(["wiki", "kits", "skill-tree"]);
 const cors = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, PUT, POST, DELETE, OPTIONS",
@@ -25,16 +25,36 @@ function validPayload(key, payload) {
     return Array.isArray(payload) && payload.length <= 2000 && payload.every(x =>
       x && typeof x === "object" && typeof x.n === "string" && typeof x.c === "string");
   }
-  return key === "kits" && Array.isArray(payload) && payload.length <= 500 && payload.every(x =>
+  if (key === "kits") return Array.isArray(payload) && payload.length <= 500 && payload.every(x =>
     Array.isArray(x) && x.length >= 6 && x.length <= 7);
+  if (key === "skill-tree") {
+    let count = 0;
+    const ids = new Set();
+    function validNodes(nodes, depth) {
+      if (!Array.isArray(nodes) || depth > 8) return false;
+      return nodes.every(node => {
+        if (!node || typeof node !== "object" || typeof node.id !== "string" || !node.id || ids.has(node.id) ||
+            typeof node.title !== "string" || !node.title.trim() || node.title.length > 160 ||
+            !Array.isArray(node.children) || ++count > 1500) return false;
+        ids.add(node.id);
+        for (const field of ["summary", "unlock", "cost", "source"]) {
+          if (node[field] !== undefined && (typeof node[field] !== "string" || node[field].length > 12000)) return false;
+        }
+        if (node.aliases !== undefined && (!Array.isArray(node.aliases) || node.aliases.length > 40 || !node.aliases.every(x => typeof x === "string" && x.length <= 160))) return false;
+        return validNodes(node.children, depth + 1);
+      });
+    }
+    return Array.isArray(payload) && payload.length <= 100 && validNodes(payload, 0);
+  }
+  return false;
 }
 
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     const url = new URL(request.url);
-    const match = /^\/state\/(wiki|kits)$/.exec(url.pathname);
-    if (match && request.method === "GET") {
+    const match = /^\/state\/([a-z-]+)$/.exec(url.pathname);
+    if (match && ALLOWED_KEYS.has(match[1]) && request.method === "GET") {
       const saved = await env.BFH_STATE.get(`bfh:${match[1]}`, "json");
       return json(saved || { payload: null, updated_at: null });
     }
@@ -46,7 +66,7 @@ export default {
         ? json({ ok: true })
         : json({ error: "Code admin incorrect." }, 401);
     }
-    if (match && request.method === "DELETE") {
+    if (match && ALLOWED_KEYS.has(match[1]) && request.method === "DELETE") {
       if (!env.ADMIN_CODE) return json({ error: "ADMIN_CODE is not configured." }, 503);
       if (!sameSecret(request.headers.get("X-Admin-Code"), env.ADMIN_CODE)) {
         return json({ error: "Code admin incorrect." }, 401);
@@ -55,7 +75,7 @@ export default {
       await env.BFH_STATE.put(`bfh:${match[1]}`, JSON.stringify(saved));
       return json({ ok: true, updated_at: saved.updated_at });
     }
-    if (match && request.method === "PUT") {
+    if (match && ALLOWED_KEYS.has(match[1]) && request.method === "PUT") {
       if (!env.ADMIN_CODE) return json({ error: "ADMIN_CODE is not configured." }, 503);
       if (!sameSecret(request.headers.get("X-Admin-Code"), env.ADMIN_CODE)) {
         return json({ error: "Code admin incorrect." }, 401);
