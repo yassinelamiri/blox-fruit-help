@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:54:58Z",
+ "updated": "2026-12-25T13:11:45Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -425,6 +425,60 @@
   "Bluesteel Rocket": {
    "v": 20000000,
    "d": 3,
+   "t": null,
+   "k": "l"
+  },
+  "Ember Dragon (West)": {
+   "v": 8,
+   "d": null,
+   "t": null,
+   "k": "g"
+  },
+  "Galaxy Empyrean (Kitsune)": {
+   "v": 8,
+   "d": null,
+   "t": null,
+   "k": "g"
+  },
+  "Dragon (West)": {
+   "v": 3060000000,
+   "d": 8,
+   "t": null,
+   "k": "f"
+  },
+  "Dragon (East)": {
+   "v": 2550000000,
+   "d": 8,
+   "t": null,
+   "k": "f"
+  },
+  "Frostbound Dragon (North)": {
+   "v": 11640000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Ravenous Venom": {
+   "v": 4590000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Fiend (Yeti)": {
+   "v": 1300000000,
+   "d": 7,
+   "t": null,
+   "k": "l"
+  },
+  "Empyrean (Kitsune)": {
+   "v": 9000000000,
+   "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Runic Fiend (Yeti)": {
+   "v": 2550000000,
+   "d": 8,
    "t": null,
    "k": "l"
   }
