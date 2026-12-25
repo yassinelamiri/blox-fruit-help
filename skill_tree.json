@@ -219,6 +219,700 @@
                 ]
               }
             ]
+          },
+          {
+            "id": "fruit-rocket",
+            "title": "Rocket",
+            "kind": "fruit",
+            "aliases": [
+              "Kilo",
+              "Kilo-Kilo"
+            ],
+            "summary": "Common · Natural. Tarif de référence : 5 000 Beli; permanent 50 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "5 000 Beli / 50 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-spin",
+            "title": "Spin",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Common · Natural. Tarif de référence : 7 500 Beli; permanent 75 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "7 500 Beli / 75 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-blade",
+            "title": "Blade",
+            "kind": "fruit",
+            "aliases": [
+              "Chop"
+            ],
+            "summary": "Common · Natural. Tarif de référence : 30 000 Beli; permanent 100 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "30 000 Beli / 100 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-spring",
+            "title": "Spring",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Common · Natural. Tarif de référence : 60 000 Beli; permanent 180 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "60 000 Beli / 180 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-bomb",
+            "title": "Bomb",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Common · Natural. Tarif de référence : 80 000 Beli; permanent 220 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "80 000 Beli / 220 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-smoke",
+            "title": "Smoke",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Common · Elemental. Tarif de référence : 100 000 Beli; permanent 250 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "100 000 Beli / 250 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-spike",
+            "title": "Spike",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Common · Natural. Tarif de référence : 180 000 Beli; permanent 380 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "180 000 Beli / 380 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-flame",
+            "title": "Flame",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Uncommon · Elemental. Tarif de référence : 250 000 Beli; permanent 550 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "250 000 Beli / 550 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-ice",
+            "title": "Ice",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Uncommon · Elemental. Tarif de référence : 350 000 Beli; permanent 750 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "350 000 Beli / 750 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-sand",
+            "title": "Sand",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Uncommon · Elemental. Tarif de référence : 420 000 Beli; permanent 850 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "420 000 Beli / 850 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-dark",
+            "title": "Dark",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Uncommon · Elemental. Tarif de référence : 500 000 Beli; permanent 950 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "500 000 Beli / 950 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-eagle",
+            "title": "Eagle",
+            "kind": "fruit",
+            "aliases": [
+              "Falcon"
+            ],
+            "summary": "Uncommon · Beast. Tarif de référence : 550 000 Beli; permanent 975 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "550 000 Beli / 975 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-diamond",
+            "title": "Diamond",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Uncommon · Natural. Tarif de référence : 600 000 Beli; permanent 1 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "600 000 Beli / 1 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-light",
+            "title": "Light",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Rare · Elemental. Tarif de référence : 650 000 Beli; permanent 1 100 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "650 000 Beli / 1 100 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-rubber",
+            "title": "Rubber",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Rare · Natural. Tarif de référence : 750 000 Beli; permanent 1 200 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "750 000 Beli / 1 200 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-ghost",
+            "title": "Ghost",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Rare · Natural. Tarif de référence : 940 000 Beli; permanent 1 275 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "940 000 Beli / 1 275 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-magma",
+            "title": "Magma",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Rare · Elemental. Tarif de référence : 960 000 Beli; permanent 1 300 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "960 000 Beli / 1 300 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-quake",
+            "title": "Quake",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Legendary · Natural. Tarif de référence : 1 000 000 Beli; permanent 1 500 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 000 000 Beli / 1 500 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-buddha",
+            "title": "Buddha",
+            "kind": "fruit",
+            "aliases": [
+              "Human: Buddha"
+            ],
+            "summary": "Legendary · Beast. Tarif de référence : 1 200 000 Beli; permanent 1 650 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 200 000 Beli / 1 650 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-love",
+            "title": "Love",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Legendary · Natural. Tarif de référence : 1 300 000 Beli; permanent 1 700 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 300 000 Beli / 1 700 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-creation",
+            "title": "Creation",
+            "kind": "fruit",
+            "aliases": [
+              "Barrier"
+            ],
+            "summary": "Legendary · Natural. Tarif de référence : 1 400 000 Beli; permanent 1 750 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 400 000 Beli / 1 750 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-spider",
+            "title": "Spider",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Legendary · Natural. Tarif de référence : 1 500 000 Beli; permanent 1 800 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 500 000 Beli / 1 800 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-sound",
+            "title": "Sound",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Legendary · Natural. Tarif de référence : 1 700 000 Beli; permanent 1 900 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 700 000 Beli / 1 900 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-phoenix",
+            "title": "Phoenix",
+            "kind": "fruit",
+            "aliases": [
+              "Bird: Phoenix"
+            ],
+            "summary": "Legendary · Beast. Tarif de référence : 1 800 000 Beli; permanent 2 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 800 000 Beli / 2 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-portal",
+            "title": "Portal",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Legendary · Natural. Tarif de référence : 1 900 000 Beli; permanent 2 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "1 900 000 Beli / 2 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-lightning",
+            "title": "Lightning",
+            "kind": "fruit",
+            "aliases": [
+              "Rumble"
+            ],
+            "summary": "Legendary · Elemental. Tarif de référence : 2 100 000 Beli; permanent 2 100 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 100 000 Beli / 2 100 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-pain",
+            "title": "Pain",
+            "kind": "fruit",
+            "aliases": [
+              "Paw"
+            ],
+            "summary": "Legendary · Natural. Tarif de référence : 2 300 000 Beli; permanent 2 200 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 300 000 Beli / 2 200 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-blizzard",
+            "title": "Blizzard",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Legendary · Elemental. Tarif de référence : 2 400 000 Beli; permanent 2 250 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 400 000 Beli / 2 250 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-gravity",
+            "title": "Gravity",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Natural. Tarif de référence : 2 500 000 Beli; permanent 2 300 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 500 000 Beli / 2 300 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-mammoth",
+            "title": "Mammoth",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Beast. Tarif de référence : 2 700 000 Beli; permanent 2 350 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 700 000 Beli / 2 350 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-t-rex",
+            "title": "T-Rex",
+            "kind": "fruit",
+            "aliases": [
+              "T Rex"
+            ],
+            "summary": "Mythical · Beast. Tarif de référence : 2 700 000 Beli; permanent 2 350 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 700 000 Beli / 2 350 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-dough",
+            "title": "Dough",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Elemental. Tarif de référence : 2 800 000 Beli; permanent 2 400 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 800 000 Beli / 2 400 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-shadow",
+            "title": "Shadow",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Natural. Tarif de référence : 2 900 000 Beli; permanent 2 425 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "2 900 000 Beli / 2 425 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-gas",
+            "title": "Gas",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Elemental. Tarif de référence : 3 200 000 Beli; permanent 2 500 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "3 200 000 Beli / 2 500 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": [
+              {
+                "id": "fruit-gas-hellfire-mutation-halloween-2026",
+                "title": "Hellfire (mutation / Halloween 2026)",
+                "kind": "branch",
+                "aliases": [
+                  "hellfire (mutation / halloween 2026)",
+                  "hellfire"
+                ],
+                "summary": "Mutation d’événement associée à Gas, signalée pour l’événement Halloween 2026. Détails et disponibilité à recontrôler.",
+                "unlock": "Mutation d’événement; obtention exacte à vérifier.",
+                "cost": "",
+                "source": "https://blox-fruits.fandom.com/wiki/Updates",
+                "status": "needs-review",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "fruit-spirit",
+            "title": "Spirit",
+            "kind": "fruit",
+            "aliases": [
+              "Soul"
+            ],
+            "summary": "Mythical · Natural. Tarif de référence : 3 400 000 Beli; permanent 2 550 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "3 400 000 Beli / 2 550 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-tiger",
+            "title": "Tiger",
+            "kind": "fruit",
+            "aliases": [
+              "Leopard"
+            ],
+            "summary": "Mythical · Beast. Tarif de référence : 5 000 000 Beli; permanent 3 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "5 000 000 Beli / 3 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-yeti",
+            "title": "Yeti",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Beast. Tarif de référence : 5 000 000 Beli; permanent 3 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "5 000 000 Beli / 3 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": [
+              {
+                "id": "fruit-yeti-fiend-mutation-saint-valentin-2026",
+                "title": "Fiend (mutation / Saint-Valentin 2026)",
+                "kind": "branch",
+                "aliases": [
+                  "fiend (mutation / saint-valentin 2026)",
+                  "fiend"
+                ],
+                "summary": "Mutation d’événement associée à Yeti, signalée dans les mises à jour de 2026. Détails et disponibilité à recontrôler.",
+                "unlock": "Mutation d’événement; obtention exacte à vérifier.",
+                "cost": "",
+                "source": "https://blox-fruits.fandom.com/wiki/Updates",
+                "status": "needs-review",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "fruit-magnet",
+            "title": "Magnet",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Natural. Tarif de référence : 6 000 000 Beli; permanent 3 500 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "6 000 000 Beli / 3 500 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-kitsune",
+            "title": "Kitsune",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Beast. Tarif de référence : 8 000 000 Beli; permanent 4 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "8 000 000 Beli / 4 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-control",
+            "title": "Control",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Natural. Tarif de référence : 9 000 000 Beli; permanent 4 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "9 000 000 Beli / 4 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "fruit-dragon",
+            "title": "Dragon",
+            "kind": "fruit",
+            "aliases": [],
+            "summary": "Mythical · Beast. Tarif de référence : 15 000 000 Beli; permanent 5 000 Robux. Liste catalogue de référence mise à jour le 15/10/2026; tarifs et classifications à recontrôler après chaque mise à jour.",
+            "unlock": "Dealer quand en stock; le stock tourne.",
+            "cost": "15 000 000 Beli / 5 000 Robux permanent (référence datée; à vérifier en jeu).",
+            "source": "https://progameguides.com/roblox/all-fruits-in-roblox-blox-fruits/",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "announcement-blox-bulletin-028",
+            "title": "Noël 2026 — Bulletin #028 (Update 31 à confirmer)",
+            "kind": "branch",
+            "aliases": [
+              "update 31",
+              "update31",
+              "blox bulletin 28",
+              "bulletin #028",
+              "event noel 2026"
+            ],
+            "summary": "Aperçu officiel publié avant Noël; le bulletin n’indique pas de numéro de version officiel ni de date/heure exacte. Les détails restent « à vérifier » jusqu’à la mise en ligne.",
+            "unlock": "Annonce officielle Gamer Robot, 16/12/2026.",
+            "cost": "",
+            "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+            "status": "needs-review",
+            "children": [
+              {
+                "id": "announcement-blox-bulletin-028-v-nement-de-no-l-annonc",
+                "title": "Événement de Noël annoncé",
+                "kind": "branch",
+                "aliases": [
+                  "événement de noël annoncé",
+                  "update 31 événement de noël annoncé",
+                  "bulletin 28 événement de noël annoncé"
+                ],
+                "summary": "Livraisons dans les trois mers, Candy, gacha festif et objets de retour; prix et récompenses exactes non publiés. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              },
+              {
+                "id": "announcement-blox-bulletin-028-arbre-d-cor-et-bo-tes-cadeaux",
+                "title": "Arbre décoré et boîtes-cadeaux",
+                "kind": "branch",
+                "aliases": [
+                  "arbre décoré et boîtes-cadeaux",
+                  "update 31 arbre décoré et boîtes-cadeaux",
+                  "bulletin 28 arbre décoré et boîtes-cadeaux"
+                ],
+                "summary": "Boîtes cachées sur les îles pour obtenir des décorations; certaines cachent des intrus non identifiés. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              },
+              {
+                "id": "announcement-blox-bulletin-028-fruit-gratuit-le-25-d-cembre",
+                "title": "Fruit gratuit le 25 décembre",
+                "kind": "branch",
+                "aliases": [
+                  "fruit gratuit le 25 décembre",
+                  "update 31 fruit gratuit le 25 décembre",
+                  "bulletin 28 fruit gratuit le 25 décembre"
+                ],
+                "summary": "Un fruit annoncé chaque heure près du grand arbre de l’île de Noël; heure de départ inconnue. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              },
+              {
+                "id": "announcement-blox-bulletin-028-rework-complet-de-venom",
+                "title": "Rework complet de Venom",
+                "kind": "branch",
+                "aliases": [
+                  "rework complet de venom",
+                  "update 31 rework complet de venom",
+                  "bulletin 28 rework complet de venom"
+                ],
+                "summary": "Confirmé dans le bulletin. Mouvements, maîtrises, coûts, dégâts et déblocages non détaillés au 18/12/2026. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              },
+              {
+                "id": "announcement-blox-bulletin-028-visuels-ice-dark-light-flame",
+                "title": "Visuels Ice / Dark / Light / Flame",
+                "kind": "branch",
+                "aliases": [
+                  "visuels ice / dark / light / flame",
+                  "update 31 visuels ice / dark / light / flame",
+                  "bulletin 28 visuels ice / dark / light / flame"
+                ],
+                "summary": "Nouveaux visuels annoncés; ne pas en déduire des changements de dégâts ou de maîtrise. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              },
+              {
+                "id": "announcement-blox-bulletin-028-les-inconnues-shards-et-donjons",
+                "title": "Îles inconnues, shards et donjons",
+                "kind": "branch",
+                "aliases": [
+                  "îles inconnues, shards et donjons",
+                  "update 31 îles inconnues, shards et donjons",
+                  "bulletin 28 îles inconnues, shards et donjons"
+                ],
+                "summary": "Danger Meter rempli en mer pour trouver des îles; shards lumineux et donjons annoncés. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              },
+              {
+                "id": "announcement-blox-bulletin-028-reliques",
+                "title": "Reliques",
+                "kind": "branch",
+                "aliases": [
+                  "reliques",
+                  "update 31 reliques",
+                  "bulletin 28 reliques"
+                ],
+                "summary": "Ensembles donnant des bonus de combat; un bonus d’esquive parfaite en PvP est annoncé, liste et stats inconnues. Statut : annoncé par Gamer Robot le 16 décembre 2026, pas vérifié en jeu au 18 décembre.",
+                "unlock": "À confirmer après mise en ligne.",
+                "cost": "Non annoncé.",
+                "source": "https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
+                "status": "needs-review",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "fruit-meme",
+            "title": "Meme",
+            "kind": "fruit",
+            "aliases": [
+              "Meme-Meme",
+              "Meme Fruit",
+              "Meme-Meme no Mi"
+            ],
+            "summary": "Fruit Mythical de type Natural liée à l’événement Luckymaxer / April Fools 2026. Fiche communautaire : elle n’est pas vendue chez le Dealer; disponibilité actuelle à confirmer.",
+            "unlock": "Selon la fiche communautaire, récompense liée au gacha Luckymaxer / échanges; l’événement est terminé. Revalider en jeu.",
+            "cost": "Tarif de référence indiqué par la fiche : 1 Beli; non vendu au Dealer. À recontrôler.",
+            "source": "https://bloxfruitswiki.org/wiki/meme/ (source communautaire; à revalider en jeu)",
+            "status": "needs-review",
+            "children": []
           }
         ]
       },
@@ -232,7 +926,437 @@
         "cost": "",
         "source": "Arborescence de navigation du site.",
         "status": "verified",
-        "children": []
+        "children": [
+          {
+            "id": "sword-dark-dagger",
+            "title": "Dark Dagger",
+            "kind": "branch",
+            "aliases": [
+              "darkdagger",
+              "dague sombre"
+            ],
+            "summary": "Épée Mythical rare associée à Darkbeard. Épée de combat très rare; le drop n'est pas garanti.",
+            "unlock": "Peut être obtenue comme drop en battant Darkbeard à la Dark Arena, au Sea 2.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-cutlass",
+            "title": "Cutlass",
+            "kind": "branch",
+            "aliases": [
+              "cutlass sword"
+            ],
+            "summary": "Épée de départ, de rareté Common. Arme de début de jeu.",
+            "unlock": "Achetable auprès d'un Sword Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-katana",
+            "title": "Katana",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de départ, de rareté Common. Arme de début de jeu.",
+            "unlock": "Achetable auprès d'un Sword Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-dual-katana",
+            "title": "Dual Katana",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Paire de katanas de rareté Common. Arme de début de jeu.",
+            "unlock": "Achetable auprès d'un Sword Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-iron-mace",
+            "title": "Iron Mace",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Masse de rareté Common. Arme de début de jeu.",
+            "unlock": "Achetable auprès d'un marchand d'armes au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-triple-katana",
+            "title": "Triple Katana",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée à trois lames de rareté Uncommon. Épée de début de jeu.",
+            "unlock": "Achetable auprès d'un Sword Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-pipe",
+            "title": "Pipe",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Uncommon. Arme de mêlée avec des attaques de zone.",
+            "unlock": "Peut être obtenue en battant Wysper dans Upper Skylands, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-dual-headed-blade",
+            "title": "Dual-Headed Blade",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée à deux lames de rareté Uncommon. Arme de mêlée.",
+            "unlock": "Peut être obtenue en battant Wysper dans Upper Skylands, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-soul-cane",
+            "title": "Soul Cane",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Canne d'âme de rareté Uncommon. Épée de mêlée avec des attaques de glace.",
+            "unlock": "Achetable auprès du Living Skeleton à Magma Village, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-warden-s-sword",
+            "title": "Warden's Sword",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Rare. Arme de mêlée.",
+            "unlock": "Peut être obtenue en battant le Chief Warden à la Prison, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-shark-saw",
+            "title": "Shark Saw",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Rare. Arme de mêlée.",
+            "unlock": "Peut être obtenue en battant The Saw à Middle Town, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-trident",
+            "title": "Trident",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Trident de rareté Rare. Arme de mêlée.",
+            "unlock": "Peut être obtenu en battant Fishman Lord à Underwater City, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-bisento",
+            "title": "Bisento",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Grande lame de rareté Rare. Épée puissante, améliorable en version V2.",
+            "unlock": "Achetable auprès du Sword Dealer of the East à Marine Fortress, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-pole-1st-form",
+            "title": "Pole (1st Form)",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Bâton de foudre de rareté Rare. Première forme du Pole; une amélioration existe.",
+            "unlock": "Peut être obtenu en battant Thunder God à Upper Skylands, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-jitte",
+            "title": "Jitte",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Arme de rareté Rare associée à la fumée. Épée de mêlée avec des capacités de contrôle.",
+            "unlock": "Peut être obtenue en battant Smoke Admiral à Hot and Cold, au Sea 2.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-gravity-cane",
+            "title": "Gravity Cane",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Canne de rareté Legendary. Épée de mêlée avec des attaques gravitationnelles.",
+            "unlock": "Peut être obtenue en battant Fajita à Green Zone, au Sea 2.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-koko",
+            "title": "Koko",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Legendary liée au raid Order. Épée de mêlée.",
+            "unlock": "Peut être obtenue en battant Order au laboratoire du Sea 2.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-rengoku",
+            "title": "Rengoku",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Legendary liée à la glace. Épée de mêlée avec des attaques de glace.",
+            "unlock": "Trouve la Hidden Key dans le château de glace du Sea 2, puis ouvre la pièce secrète.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-midnight-blade",
+            "title": "Midnight Blade",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Legendary. Épée de mêlée.",
+            "unlock": "Achetable auprès d'El Admin au Café, au Sea 2, contre des Fragments.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-dragon-trident",
+            "title": "Dragon Trident",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Trident de rareté Legendary. Épée de mêlée avec des attaques d'eau.",
+            "unlock": "Peut être obtenu en battant Tide Keeper à Forgotten Island, au Sea 2.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-canvander",
+            "title": "Canvander",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée de rareté Legendary. Épée de mêlée.",
+            "unlock": "Peut être obtenue en battant Beautiful Pirate à Floating Turtle, au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-twin-hooks",
+            "title": "Twin Hooks",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Paire de crochets de rareté Legendary. Épée de mêlée avec des attaques rapides.",
+            "unlock": "Peut être obtenue en battant Captain Elephant à Floating Turtle, au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-shisui",
+            "title": "Shisui",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Legendary de la collection des trois épées légendaires. Une des trois épées requises pour le True Triple Katana.",
+            "unlock": "À acheter auprès du Legendary Sword Dealer lorsqu'il la propose, au Sea 2 ou au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-saddi",
+            "title": "Saddi",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Legendary de la collection des trois épées légendaires. Une des trois épées requises pour le True Triple Katana.",
+            "unlock": "À acheter auprès du Legendary Sword Dealer lorsqu'il la propose, au Sea 2 ou au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-wando",
+            "title": "Wando",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Legendary de la collection des trois épées légendaires. Une des trois épées requises pour le True Triple Katana.",
+            "unlock": "À acheter auprès du Legendary Sword Dealer lorsqu'il la propose, au Sea 2 ou au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-yama",
+            "title": "Yama",
+            "kind": "branch",
+            "aliases": [
+              "enchma"
+            ],
+            "summary": "Épée Mythical cachée à Hydra Island. Épée de mêlée; nécessaire pour obtenir le Cursed Dual Katana.",
+            "unlock": "Termine suffisamment de quêtes de l'Elite Hunter ou bats des Elite Pirates, puis récupère l'épée dans le temple d'Hydra Island.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-tushita",
+            "title": "Tushita",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Mythical du Sea 3. Épée de mêlée; nécessaire pour obtenir le Cursed Dual Katana.",
+            "unlock": "Complète l'épreuve de la torche à Hydra Island puis bats Longma.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-hallow-scythe",
+            "title": "Hallow Scythe",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Faux Mythical liée au Soul Reaper. Arme de mêlée rare.",
+            "unlock": "Peut être obtenue comme drop en battant Soul Reaper au Haunted Castle, au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-spikey-trident",
+            "title": "Spikey Trident",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Trident Mythical lié à Cake Prince. Épée de mêlée avec des attaques à distance.",
+            "unlock": "Peut être obtenu en battant Cake Prince au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-true-triple-katana",
+            "title": "True Triple Katana",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Mythical fabriquée à partir des trois épées légendaires. Épée de mêlée puissante.",
+            "unlock": "Obtiens Shisui, Saddi et Wando, monte leur maîtrise, puis achète le TTK au Legendary Sword Dealer.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-shark-anchor",
+            "title": "Shark Anchor",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Mythical associée aux requins. Épée de mêlée avec des attaques de zone.",
+            "unlock": "Peut être obtenue en battant un Terrorshark équipé de l'Anchor Terrorshark.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-fox-lamp",
+            "title": "Fox Lamp",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Arme Mythical de l'événement Kitsune. Épée de mêlée liée à l'événement Kitsune.",
+            "unlock": "À obtenir pendant l'événement du Kitsune Shrine en mer, au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-dragonheart",
+            "title": "Dragonheart",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Épée Mythical associée au Dragon Dojo. Épée de mêlée de fin de jeu.",
+            "unlock": "À obtenir auprès des activités du Dragon Dojo au Sea 3; les conditions exactes peuvent évoluer avec les mises à jour.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-pole-2nd-form",
+            "title": "Pole (2nd Form)",
+            "kind": "branch",
+            "aliases": [
+              "pole v2"
+            ],
+            "summary": "Version améliorée du Pole, aussi appelée Pole V2. Version plus puissante du Pole.",
+            "unlock": "Améliore le Pole (1st Form) auprès de Thunder God après avoir satisfait aux exigences du jeu.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "sword-bisento-v2",
+            "title": "Bisento V2",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Version éveillée du Bisento. Version améliorée du Bisento.",
+            "unlock": "Possède le Bisento puis bats Greybeard au Sea 2 pour le faire évoluer.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          }
+        ]
       },
       {
         "id": "blox-fruit-guns",
@@ -244,9 +1368,145 @@
         "cost": "",
         "source": "Arborescence de navigation du site.",
         "status": "verified",
-        "children": []
+        "children": [
+          {
+            "id": "gun-flintlock",
+            "title": "Flintlock",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Pistolet de rareté Common. Arme à distance de début de jeu.",
+            "unlock": "Achetable auprès d'un Gun Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-musket",
+            "title": "Musket",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Fusil de rareté Common. Arme à distance de début de jeu.",
+            "unlock": "Achetable auprès d'un Gun Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-refined-slingshot",
+            "title": "Refined Slingshot",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Lance-pierre amélioré. Arme à distance de début de jeu.",
+            "unlock": "Achetable auprès d'un Gun Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-cannon",
+            "title": "Cannon",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Arme à canon de rareté Uncommon. Arme à distance avec des attaques explosives.",
+            "unlock": "Achetable auprès d'un Gun Dealer au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-kabucha",
+            "title": "Kabucha",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Arme à distance de rareté Legendary. Gun utile pour les combos PvP.",
+            "unlock": "Achetable auprès d'Usopp au Kingdom of Rose, au Sea 2, contre des Fragments.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-acidum-rifle",
+            "title": "Acidum Rifle",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Fusil de rareté Legendary. Gun de combat à distance.",
+            "unlock": "Peut être obtenu comme drop pendant l'événement Factory au Sea 2.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-serpent-bow",
+            "title": "Serpent Bow",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Arc de rareté Legendary. Arme à distance.",
+            "unlock": "Peut être obtenu auprès des ennemis de Dragon Crew à Hydra Island, au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-bizarre-rifle",
+            "title": "Bizarre Rifle",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Fusil Mythical associé au Cake Land. Gun de combat à distance.",
+            "unlock": "Peut être obtenu comme drop sur Cake Queen au Sea 3.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-skull-guitar",
+            "title": "Skull Guitar",
+            "kind": "branch",
+            "aliases": [
+              "guitare crane"
+            ],
+            "summary": "Guitare Mythical du Sea 3. Gun puissant utilisé dans de nombreux combos PvP.",
+            "unlock": "Complète l'énigme du Haunted Castle et fabrique-la avec les matériaux requis.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-dragonstorm",
+            "title": "Dragonstorm",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Gun Mythical associé au Dragon Dojo. Arme à distance de fin de jeu.",
+            "unlock": "À fabriquer auprès du Dragon Hunter au Tiki Outpost après avoir obtenu les composants requis.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          },
+          {
+            "id": "gun-bazooka",
+            "title": "Bazooka",
+            "kind": "branch",
+            "aliases": [],
+            "summary": "Lance-roquettes de rareté Rare. Gun avec des attaques explosives.",
+            "unlock": "Peut être obtenu comme drop sur Wysper à Upper Skylands, au Sea 1.",
+            "cost": "",
+            "source": "Fiche locale Wiki Blox Fruit Help; à recontrôler après les mises à jour.",
+            "status": "needs-review",
+            "children": []
+          }
+        ]
       }
     ],
-    "treeVersion": 2
+    "treeVersion": 2,
+    "catalogVersion": 3
   }
 ]
