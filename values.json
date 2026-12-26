@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:31:52Z",
+ "updated": "2026-12-26T04:52:53Z",
  "source": "bloxfruitsvalues.com",
  "items": {
   "West Dragon": {
@@ -159,7 +159,7 @@
    "k": "l"
   },
   "Doghouse (Frame Break)": {
-   "v": 11820000000,
+   "v": 13320000000,
    "d": 7,
    "t": null,
    "k": "l"
@@ -201,7 +201,7 @@
    "k": "l"
   },
   "Vibes (Frame Break)": {
-   "v": 12000000000,
+   "v": 12580000000,
    "d": 7,
    "t": null,
    "k": "l"
@@ -237,8 +237,8 @@
    "k": "l"
   },
   "Meme-Meme": {
-   "v": 6120000000,
-   "d": 7,
+   "v": 6810000000,
+   "d": 8,
    "t": null,
    "k": "l"
   },
@@ -363,7 +363,7 @@
    "k": "l"
   },
   "Super Spirit Pain": {
-   "v": 3400000000,
+   "v": 3450000000,
    "d": 8,
    "t": null,
    "k": "l"
@@ -479,6 +479,30 @@
   "Runic Fiend (Yeti)": {
    "v": 2550000000,
    "d": 8,
+   "t": null,
+   "k": "l"
+  },
+  "Frosty (Frame Break)": {
+   "v": 17350000000,
+   "d": 10,
+   "t": null,
+   "k": "l"
+  },
+  "Parrot Eagle": {
+   "v": 8340000000,
+   "d": 4,
+   "t": null,
+   "k": "l"
+  },
+  "Werewolf (Tiger)": {
+   "v": 1240000000,
+   "d": 7,
+   "t": null,
+   "k": "l"
+  },
+  "Celestial Pain": {
+   "v": 930000000,
+   "d": 7,
    "t": null,
    "k": "l"
   }
