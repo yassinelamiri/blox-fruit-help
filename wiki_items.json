@@ -1311,18 +1311,6 @@
     ]
   },
   {
-    "n": "Meme",
-    "c": "Fruits",
-    "d": "Fruit Mythical de type Natural lié à l’événement Luckymaxer / April Fools 2026. Objet limité, non vendu par le Dealer; disponibilité actuelle à confirmer.",
-    "h": "La fiche wiki communautaire le rattache au gacha de l’événement Luckymaxer puis aux échanges. L’événement est terminé; confirme l’obtention en jeu.",
-    "u": "Source secondaire : https://bloxfruitswiki.org/wiki/meme/ — fiche revue le 9 novembre 2026; pas de version permanente connue dans cette fiche.",
-    "a": [
-      "Meme-Meme",
-      "fruit meme",
-      "meme fruit"
-    ]
-  },
-  {
     "n": "Blox Bulletin #028 — événement de Noël annoncé",
     "c": "Événements",
     "d": "Annonce développeur publiée le 16 décembre 2026. Le bulletin annonce un événement festif avant Noël, un rework complet de Venom, de nouveaux visuels pour Ice, Dark, Light et Flame, des îles maritimes non cartographiées, des fragments liés aux fruits, des donjons et des Reliques. Le bulletin ne donne pas de numéro de version officiel ni d’heure/date exacte de mise en ligne. Source officielle : https://gamerrobot.com/blogs/news/the-blox-bulletin-028",
@@ -1462,6 +1450,19 @@
       "update 31",
       "version 31",
       "numéro update 31"
+    ]
+  },
+  {
+    "n": "Meme (rumeur non canonique)",
+    "c": "Événements",
+    "d": "Fiche communautaire attribuant un fruit limité nommé Meme à un événement Luckymaxer / April Fools 2026. Son statut canonique, sa disponibilité et les détails d’obtention ne sont pas confirmés par une source officielle accessible ici. Ne pas le compter parmi les 42 fruits jouables confirmés.",
+    "h": "À traiter comme rumeur ou contenu événementiel non vérifié; ne pas confondre avec les fruits canoniques du catalogue.",
+    "u": "Référence communautaire, non officielle : https://bloxfruitswiki.org/wiki/meme/ — informations à vérifier; aucune confirmation officielle fournie.",
+    "a": [
+      "Meme",
+      "Meme-Meme",
+      "fruit meme",
+      "meme fruit"
     ]
   }
 ]
