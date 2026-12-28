@@ -7289,6 +7289,672 @@
       }
     ],
     "treeVersion": 3,
-    "catalogVersion": 4
+    "catalogVersion": 5,
+    "connections": [
+      {
+        "id": "rel-sea2-entry-quest",
+        "from": "kb-blox-fruit-quests-second-sea-quest",
+        "to": "kb-blox-fruit-progression-acces-sea-2",
+        "label": "guide vers le déblocage Sea 2",
+        "kind": "progression",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-sea2-entry-island",
+        "from": "kb-blox-fruit-progression-acces-sea-2",
+        "to": "kb-blox-fruit-islands-sea-2-second-sea",
+        "label": "ouvre l’accès à",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-sea3-entry-quest",
+        "from": "kb-blox-fruit-quests-third-sea-quest",
+        "to": "kb-blox-fruit-progression-acces-sea-3",
+        "label": "guide vers le déblocage Sea 3",
+        "kind": "progression",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-sea3-entry-island",
+        "from": "kb-blox-fruit-progression-acces-sea-3",
+        "to": "kb-blox-fruit-islands-sea-3-third-sea",
+        "label": "ouvre l’accès à",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-bartilo-colosseum",
+        "from": "kb-kb-blox-fruit-islands-sea-2-second-sea-colosseum",
+        "to": "kb-blox-fruit-quests-bartilo-quest",
+        "label": "renvoie à la quête",
+        "kind": "quest",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-bartilo-sea3",
+        "from": "kb-blox-fruit-quests-bartilo-quest",
+        "to": "kb-blox-fruit-progression-acces-sea-3",
+        "label": "participe à la progression vers",
+        "kind": "progression",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-don-swan-route",
+        "from": "kb-blox-fruit-quests-don-swan-rip-indra-route",
+        "to": "kb-boss-kb-boss-group-sea-2-boss-de-progression-don-swan",
+        "label": "commence avec",
+        "kind": "quest",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-swan-indra-route",
+        "from": "kb-blox-fruit-quests-don-swan-rip-indra-route",
+        "to": "kb-blox-fruit-bosses-rip-indra",
+        "label": "mène à la rencontre de",
+        "kind": "quest",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-indra-colors",
+        "from": "kb-kb-blox-fruit-quests-quetes-puzzles-du-wiki-loca-e0d71c",
+        "to": "kb-blox-fruit-bosses-rip-indra",
+        "label": "prépare la rencontre de",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-chalice-indra",
+        "from": "kb-blox-fruit-materials-gods-chalice-sweet-chalice",
+        "to": "kb-blox-fruit-bosses-rip-indra",
+        "label": "sert à invoquer",
+        "kind": "summon",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-sweet-chalice-summon",
+        "from": "kb-kb-blox-fruit-quests-objets-cles-sweet-chalice",
+        "to": "kb-blox-fruit-quests-dough-king-summoning",
+        "label": "entre dans la chaîne d’invocation",
+        "kind": "uses",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-cocoa-summon",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-9747c0",
+        "to": "kb-blox-fruit-quests-dough-king-summoning",
+        "label": "matériau de la chaîne d’invocation",
+        "kind": "uses",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-summon-dough",
+        "from": "kb-blox-fruit-quests-dough-king-summoning",
+        "to": "kb-blox-fruit-bosses-dough-king",
+        "label": "permet de faire apparaître",
+        "kind": "summon",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-dough-fractal",
+        "from": "kb-blox-fruit-bosses-dough-king",
+        "to": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-5ae014",
+        "label": "peut récompenser le",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-fractal-v4",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-5ae014",
+        "to": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "label": "sert dans le parcours de",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-bluegear-v4",
+        "from": "kb-kb-blox-fruit-quests-objets-cles-blue-gear",
+        "to": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "label": "fait partie des prérequis de",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-temple-v4",
+        "from": "kb-kb-blox-fruit-islands-sea-3-third-sea-temple-of-",
+        "to": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "label": "lieu du parcours",
+        "kind": "location",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-quest-v4-trial",
+        "from": "kb-blox-fruit-quests-race-v4",
+        "to": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "label": "détaille le parcours de",
+        "kind": "quest",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-human-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-human-v4-race-awakening",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-rabbit-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-rabbit-mink-v4-race-awakenin",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-shark-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-shark-fish-v4-race-awakening",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-angel-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-angel-sky-v4-race-awakening",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-ghoul-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-ghoul-v4-race-awakening",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-cyborg-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-cyborg-v4-race-awakening",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-v4-draco-trial",
+        "from": "kb-blox-fruit-races-race-v4-temple-of-time-trials",
+        "to": "kb-kb-blox-fruit-races-draco-v4-race-awakening",
+        "label": "ouvre les essais de",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-chip-raids",
+        "from": "kb-kb-blox-fruit-quests-objets-cles-raid-chip",
+        "to": "kb-blox-fruit-bosses-raids-de-fruits",
+        "label": "lance une",
+        "kind": "summon",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-chip-advanced-raids",
+        "from": "kb-kb-blox-fruit-quests-objets-cles-raid-chip",
+        "to": "kb-blox-fruit-bosses-advanced-raids",
+        "label": "sert aussi aux",
+        "kind": "summon",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-raids-awakening",
+        "from": "kb-blox-fruit-bosses-raids-de-fruits",
+        "to": "kb-blox-fruit-fruits-awakening-eveil",
+        "label": "font progresser l’éveil des fruits",
+        "kind": "awakening",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-raids-fragments",
+        "from": "kb-blox-fruit-bosses-raids-de-fruits",
+        "to": "kb-blox-fruit-materials-fragments",
+        "label": "récompensent des",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-ectoplasm-ship",
+        "from": "kb-blox-fruit-materials-ectoplasm",
+        "to": "kb-kb-blox-fruit-islands-sea-2-second-sea-cursed-sh",
+        "label": "se récolte notamment au",
+        "kind": "farm",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-ectoplasm-ghoul",
+        "from": "kb-blox-fruit-materials-ectoplasm",
+        "to": "kb-blox-fruit-quests-ghoul-race-quest",
+        "label": "entre dans le parcours de",
+        "kind": "uses",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-ghoul-quest-race",
+        "from": "kb-blox-fruit-quests-ghoul-race-quest",
+        "to": "kb-blox-fruit-races-ghoul",
+        "label": "débloque la race",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-ectoplasm-mask",
+        "from": "kb-blox-fruit-materials-ectoplasm",
+        "to": "kb-kb-blox-fruit-accessories-accessoires-catalogue--226791",
+        "label": "sert à acheter",
+        "kind": "craft",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-fist-darkbeard",
+        "from": "kb-blox-fruit-materials-fist-of-darkness",
+        "to": "kb-blox-fruit-bosses-darkbeard",
+        "label": "permet d’invoquer",
+        "kind": "summon",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-fist-cyborg",
+        "from": "kb-blox-fruit-materials-fist-of-darkness",
+        "to": "kb-blox-fruit-quests-cyborg-puzzle",
+        "label": "intervient dans le parcours",
+        "kind": "quest",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-cyborg-puzzle-race",
+        "from": "kb-blox-fruit-quests-cyborg-puzzle",
+        "to": "kb-blox-fruit-races-cyborg",
+        "label": "fait partie du déblocage de",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-water-sharkman",
+        "from": "kb-blox-fruit-styles-water-kung-fu",
+        "to": "kb-blox-fruit-styles-sharkman-karate",
+        "label": "évolution de style vers",
+        "kind": "upgrade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-mystic-sharkman",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-8af049",
+        "to": "kb-blox-fruit-styles-sharkman-karate",
+        "label": "matériau requis pour",
+        "kind": "craft",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-fish-sharkman",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-61719d",
+        "to": "kb-blox-fruit-styles-sharkman-karate",
+        "label": "matériau requis pour",
+        "kind": "craft",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-electric-claw",
+        "from": "kb-blox-fruit-styles-electric",
+        "to": "kb-blox-fruit-styles-electric-claw",
+        "label": "évolution de style vers",
+        "kind": "upgrade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-dragon-talon",
+        "from": "kb-blox-fruit-styles-dragon-breath",
+        "to": "kb-blox-fruit-styles-dragon-talon",
+        "label": "évolution de style vers",
+        "kind": "upgrade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-dragonscale-talon",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-100412",
+        "to": "kb-blox-fruit-styles-dragon-talon",
+        "label": "matériau de progression associé à",
+        "kind": "craft",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-darkstep-deathstep",
+        "from": "kb-blox-fruit-styles-dark-step",
+        "to": "kb-blox-fruit-styles-death-step",
+        "label": "évolution de style vers",
+        "kind": "upgrade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-superhuman-godhuman",
+        "from": "kb-blox-fruit-styles-superhuman",
+        "to": "kb-blox-fruit-styles-godhuman",
+        "label": "précurseur de",
+        "kind": "upgrade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-godhuman-route",
+        "from": "kb-blox-fruit-styles-godhuman-route-de-prerequis",
+        "to": "kb-blox-fruit-styles-godhuman",
+        "label": "documente les prérequis de",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-route-darkstep",
+        "from": "kb-blox-fruit-styles-godhuman-route-de-prerequis",
+        "to": "kb-blox-fruit-styles-dark-step",
+        "label": "demande la maîtrise des styles, dont",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-route-electric",
+        "from": "kb-blox-fruit-styles-godhuman-route-de-prerequis",
+        "to": "kb-blox-fruit-styles-electric",
+        "label": "demande la maîtrise des styles, dont",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-route-water",
+        "from": "kb-blox-fruit-styles-godhuman-route-de-prerequis",
+        "to": "kb-blox-fruit-styles-water-kung-fu",
+        "label": "demande la maîtrise des styles, dont",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-route-dragon",
+        "from": "kb-blox-fruit-styles-godhuman-route-de-prerequis",
+        "to": "kb-blox-fruit-styles-dragon-breath",
+        "label": "demande la maîtrise des styles, dont",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-yama-puzzle-sword",
+        "from": "kb-blox-fruit-quests-yama-puzzle",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-yama",
+        "label": "guide vers l’obtention de",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-tushita-puzzle-sword",
+        "from": "kb-blox-fruit-quests-tushita-puzzle",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-tush",
+        "label": "guide vers l’obtention de",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-yama-cdk",
+        "from": "kb-kb-blox-fruit-weapons-epees-catalogue-local-yama",
+        "to": "kb-blox-fruit-quests-cursed-dual-katana-puzzle",
+        "label": "l’une des deux épées requises pour",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-tushita-cdk",
+        "from": "kb-kb-blox-fruit-weapons-epees-catalogue-local-tush",
+        "to": "kb-blox-fruit-quests-cursed-dual-katana-puzzle",
+        "label": "l’une des deux épées requises pour",
+        "kind": "prerequisite",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-yama-cdk-route",
+        "from": "kb-blox-fruit-quests-yama-cursed-dual-katana",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-yama",
+        "label": "relie la progression vers",
+        "kind": "quest",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-tushita-trial-sword",
+        "from": "kb-blox-fruit-quests-tushita-trial",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-tush",
+        "label": "permet d’obtenir",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-soul-puzzle-guitar",
+        "from": "kb-blox-fruit-quests-soul-guitar-puzzle",
+        "to": "kb-kb-blox-fruit-weapons-guns-catalogue-local-skull",
+        "label": "permet d’obtenir",
+        "kind": "unlock",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-soul-bones",
+        "from": "kb-blox-fruit-materials-bones",
+        "to": "kb-blox-fruit-quests-soul-guitar-puzzle",
+        "label": "ressource du puzzle de",
+        "kind": "uses",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-soul-ecto",
+        "from": "kb-blox-fruit-materials-ectoplasm",
+        "to": "kb-blox-fruit-quests-soul-guitar-puzzle",
+        "label": "ressource du puzzle de",
+        "kind": "uses",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-soulreaper-guitar",
+        "from": "kb-blox-fruit-bosses-soul-reaper",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-hall",
+        "label": "peut donner",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-danger-events",
+        "from": "kb-blox-fruit-boats-sea-danger-navigation",
+        "to": "kb-blox-fruit-sea-events-sea-danger-level-06",
+        "label": "explique le système",
+        "kind": "system",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-sea-prep-events",
+        "from": "kb-blox-fruit-sea-events-preparer-un-sea-event",
+        "to": "kb-blox-fruit-boats-sea-danger-navigation",
+        "label": "prépare la navigation de",
+        "kind": "guide",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-frozen-leviathan",
+        "from": "kb-blox-fruit-sea-events-frozen-dimension",
+        "to": "kb-blox-fruit-sea-events-leviathan",
+        "label": "zone liée à l’événement",
+        "kind": "location",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-event-leviathan-boss",
+        "from": "kb-blox-fruit-sea-events-leviathan",
+        "to": "kb-blox-fruit-bosses-leviathan",
+        "label": "rencontre de boss détaillée dans",
+        "kind": "encounter",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-leviathan-scale",
+        "from": "kb-blox-fruit-bosses-leviathan",
+        "to": "kb-blox-fruit-materials-leviathan-scales-heart",
+        "label": "fournit des ressources décrites dans",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-leviathan-scale-item",
+        "from": "kb-blox-fruit-materials-leviathan-scales-heart",
+        "to": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-8cdded",
+        "label": "inclut",
+        "kind": "contains",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-leviathan-sanguine",
+        "from": "kb-blox-fruit-materials-leviathan-scales-heart",
+        "to": "kb-blox-fruit-styles-sanguine-art",
+        "label": "entre dans les prérequis de",
+        "kind": "craft",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-leviathan-shield",
+        "from": "kb-blox-fruit-bosses-leviathan",
+        "to": "kb-kb-blox-fruit-accessories-accessoires-catalogue--d60491",
+        "label": "peut donner",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-terror-event-boss",
+        "from": "kb-blox-fruit-sea-events-terrorshark",
+        "to": "kb-blox-fruit-bosses-terrorshark",
+        "label": "rencontre de boss détaillée dans",
+        "kind": "encounter",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-terror-eyes",
+        "from": "kb-blox-fruit-bosses-terrorshark",
+        "to": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-d74854",
+        "label": "récompense associée",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-terror-anchor",
+        "from": "kb-blox-fruit-bosses-terrorshark",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-shar-31d09b",
+        "label": "peut débloquer la progression vers",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-sea-beast-bounty",
+        "from": "kb-blox-fruit-sea-events-sea-beast",
+        "to": "kb-blox-fruit-bounty-summon-sea-beast-a-10m",
+        "label": "rencontre reliée à la capacité",
+        "kind": "system",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-bounty-summon",
+        "from": "kb-blox-fruit-bounty-bounty-vs-honor",
+        "to": "kb-blox-fruit-bounty-summon-sea-beast-a-10m",
+        "label": "progresse jusqu’au palier",
+        "kind": "progression",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-kitsune-azure",
+        "from": "kb-blox-fruit-sea-events-kitsune-island",
+        "to": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-8e7355",
+        "label": "permet la collecte de",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-azure-mask",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-8e7355",
+        "to": "kb-kb-blox-fruit-accessories-accessoires-catalogue--02315a",
+        "label": "s’échange contre des récompenses, dont",
+        "kind": "trade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-azure-ribbon",
+        "from": "kb-kb-blox-fruit-materials-materiaux-catalogue-loca-8e7355",
+        "to": "kb-kb-blox-fruit-accessories-accessoires-catalogue--66c81c",
+        "label": "s’échange contre des récompenses, dont",
+        "kind": "trade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-haunted-reaper",
+        "from": "kb-kb-blox-fruit-islands-sea-3-third-sea-haunted-ca",
+        "to": "kb-blox-fruit-bosses-soul-reaper",
+        "label": "zone d’invocation associée à",
+        "kind": "summon",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-reaper-bones",
+        "from": "kb-blox-fruit-bosses-soul-reaper",
+        "to": "kb-blox-fruit-materials-bones",
+        "label": "récompense liée à",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-reaper-hallow",
+        "from": "kb-blox-fruit-bosses-soul-reaper",
+        "to": "kb-kb-blox-fruit-weapons-epees-catalogue-local-hall",
+        "label": "peut donner",
+        "kind": "reward",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-factions-bounty",
+        "from": "kb-blox-fruit-fishing-factions-pirates-marines",
+        "to": "kb-blox-fruit-bounty-bounty-vs-honor",
+        "label": "détermine le score de",
+        "kind": "system",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-fruit-trading",
+        "from": "kb-blox-fruit-fruits-echanges-stockage-permanent",
+        "to": "kb-blox-fruit-trading-zones-de-trade",
+        "label": "utilise les zones décrites dans",
+        "kind": "trade",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-fruit-storage",
+        "from": "kb-blox-fruit-fruits-echanges-stockage-permanent",
+        "to": "kb-blox-fruit-trading-stocker-un-fruit",
+        "label": "détaille le stockage de",
+        "kind": "system",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-dealer-fruit-list",
+        "from": "kb-blox-fruit-fruits-dealer-stock-spawn",
+        "to": "blox-fruit-fruits",
+        "label": "alimente le catalogue des",
+        "kind": "system",
+        "status": "needs-review"
+      },
+      {
+        "id": "rel-trade-price",
+        "from": "kb-blox-fruit-trading-valeur-de-trade-vs-prix-deale",
+        "to": "kb-blox-fruit-fruits-dealer-stock-spawn",
+        "label": "compare la valeur au prix du",
+        "kind": "compare",
+        "status": "needs-review"
+      }
+    ]
   }
 ]
